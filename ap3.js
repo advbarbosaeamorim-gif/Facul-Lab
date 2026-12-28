@@ -824,6 +824,16 @@ O **CNJ**, composto de **15 membros**, exerce o **controle da atuação administ
 - o CNJ **não tem função jurisdicional**: não pode rever decisões judiciais;
 - o CNJ **não tem competência sobre o STF**, que está acima dele (STF, ADI 3.367).
 
+## Justiça Federal (art. 109)
+Os juízes federais julgam, entre outras causas:
+- aquelas em que a **União**, uma **autarquia** ou uma **empresa pública federal** é autora, ré, assistente ou opoente, menos as de falência, de acidente do trabalho, eleitorais e trabalhistas (inciso I);
+- os crimes políticos e as infrações penais contra **bens, serviços ou interesse da União**, de suas autarquias ou empresas públicas, menos as contravenções (inciso IV);
+- as disputas sobre **direitos indígenas** (inciso XI).
+
+**Onde processar a União:** quando ela é ré, o autor escolhe entre o próprio **domicílio**, o lugar do **ato ou fato** e o lugar da **coisa** (§2º). A **EC 143/2026** tirou da lista o **Distrito Federal**, que antes também era uma opção. Quando a União é autora, a ação corre no domicílio da outra parte (§1º).
+
+> Exemplo: Lúcia mora em Campos e sofreu, em Niterói, um acidente com um carro da União. Ela pode propor a ação na Justiça Federal de Campos, onde mora, ou de Niterói, onde o fato aconteceu.
+
 ## Tribunais superiores e súmula vinculante
 - **STF:** é o **guardião da Constituição** (art. 102). Julga, entre outras ações, a ADI, a ADC e a ADPF, o habeas corpus contra atos de tribunais superiores e o **recurso extraordinário** contra decisões que contrariarem a Constituição. No recurso extraordinário, o recorrente deverá demonstrar a **repercussão geral** das questões constitucionais discutidas no caso, e o Tribunal só pode recusá-la pela manifestação de **2/3** de seus membros (art. 102, §3º).
 - **STJ:** é o **guardião da lei federal**. Julga, entre outros, o **recurso especial** contra decisão de TRF ou TJ que **contrariar tratado ou lei federal, ou negar-lhes vigência**; **julgar válido ato de governo local contestado em face de lei federal**; ou der a lei federal **interpretação divergente** da que lhe haja atribuído outro tribunal (art. 105, III). Também julga a homologação de sentenças estrangeiras e o exequatur às cartas rogatórias (art. 105, I, i).
@@ -833,6 +843,7 @@ O **CNJ**, composto de **15 membros**, exerce o **controle da atuação administ
 
 ?? Depois de quanto tempo o juiz de primeiro grau adquire a vitaliciedade? | Após 2 anos de exercício (art. 95, I).
 ?? O CNJ pode rever uma sentença judicial? Pode punir um Ministro do STF? | Não, nas duas perguntas. O CNJ não tem função jurisdicional e não tem competência sobre o STF.
+?? Quem processa a União pode escolher a Justiça Federal do Distrito Federal? | Não por esse motivo. Desde a EC 143/2026, as opções são o domicílio do autor, o lugar do ato ou fato e o lugar da coisa (art. 109, §2º).
 ?? Quantos votos são necessários para o STF recusar a repercussão geral e para aprovar uma súmula vinculante? | 2/3 dos membros, em ambos os casos.
 ?? A súmula vinculante obriga o Poder Legislativo? | Não na sua função de legislar. Vincula o Judiciário e a administração pública direta e indireta.
 
@@ -1163,7 +1174,7 @@ Cabe aos **Estados** a instituição de **representação de inconstitucionalida
 * Processo legislativo: iniciativa privativa do Presidente; maioria simples x absoluta; urgência 45 dias; veto 15 dias úteis e derrubada por maioria absoluta; leis delegadas
 * Medida provisória: relevância e urgência; 60 + 60; tranca em 45; vedações PPP; impostos no exercício seguinte; sem jabutis
 * Executivo: linha C-S-S; vacância (90 dias direta; 30 dias indireta); decreto autônomo; impeachment (2/3 Câmara, 2/3 Senado); imunidades do Presidente
-* Judiciário: STF 11; garantias VIR; vedações e quarentena; quinto constitucional; CNJ; repercussão geral e súmula vinculante 2/3
+* Judiciário: STF 11; garantias VIR; vedações e quarentena; quinto constitucional; CNJ; ação contra a União (domicílio do autor, fato ou coisa); repercussão geral e súmula vinculante 2/3
 * Funções essenciais: MP (U-I-I; PGR); AGU; advocacia; Defensoria; estado de defesa x sítio
 * Forças Armadas e segurança: sem HC na punição disciplinar (mérito); militar sem greve e sem partido; sem poder moderador (ADI 6.457); polícias F-R-C-M-P-M (EC 142/2026); PRF também nas ferrovias; guardas e polícias municipais facultativas; greve vedada (Tema 541)
 * Ordem econômica: trabalho e livre iniciativa; princípios do art. 170; SV 49; Estado empresário (173) x regulador (174); monopólio do petróleo e nuclear (177); política urbana (P-I-D; plano diretor 20 mil; usucapião 250 m²); reforma agrária (TDA 20 anos; 185; 186; usucapião 50 ha); art. 243

@@ -1047,6 +1047,7 @@ A aposentadoria especial é devida ao segurado que trabalha **exposto a agentes 
 - **É vedada a caracterização por categoria profissional ou ocupação** (art. 201, §1º, II, da Constituição): não basta ser médico ou vigilante; é preciso provar a **exposição efetiva** aos agentes nocivos, por meio de formulário (o **PPP**, Perfil Profissiográfico Previdenciário) e laudo técnico.
 - **Tempo de exposição:** **15, 20 ou 25 anos**, conforme o grau de nocividade.
 - **Idade mínima:** a EC 103/2019 passou a exigir também 55, 58 ou 60 anos de idade (art. 19, §1º, I), mas o STF declarou essa exigência **inconstitucional** em junho de 2026 (**ADI 6.309**). O motivo é que ela obrigava o trabalhador a ficar mais tempo exposto ao risco só para completar a idade. No fim de 2026, ainda faltava julgar os embargos de declaração, que podem ajustar os efeitos da decisão.
+- **Quem já era segurado antes da reforma** (13/11/2019) tem a regra de transição dos **pontos** (art. 21 da EC 103/2019): a soma da idade com o tempo de contribuição deve chegar a **66, 76 ou 86**, conforme a atividade exija 15, 20 ou 25 anos de exposição. O STF não derrubou essa regra, e ainda se discute se esse segurado também pode usar a regra sem idade mínima.
 - **Conversão:** a EC 103/2019 **proibiu converter tempo especial em tempo comum** para o período trabalhado depois dela, e o STF manteve essa proibição (ADI 6.309).
 
 Teses do STF:
@@ -1064,7 +1065,7 @@ A antiga "aposentadoria por invalidez" é devida ao segurado que, estando ou nã
 ?? Como se calcula a aposentadoria após a EC 103/2019? | 60% da média de todos os salários de contribuição, mais 2% por ano que exceder 20 anos (homem) ou 15 anos (mulher) de contribuição.
 ?? O professor universitário tem direito à redução de 5 anos na idade? | Não. A redução é só para o magistério na educação infantil e nos ensinos fundamental e médio (art. 201, §8º, da Constituição).
 ?? O uso de protetor auricular eficaz afasta o direito à aposentadoria especial por ruído? | Não (STF, Tema 555).
-?? A aposentadoria especial exige idade mínima? | Não. O STF declarou inconstitucional a idade mínima da EC 103/2019 (ADI 6.309, junho de 2026). Continua a exigência de 15, 20 ou 25 anos de exposição.
+?? A aposentadoria especial exige idade mínima? | Não. O STF declarou inconstitucional a idade mínima da EC 103/2019 (ADI 6.309, junho de 2026). Continuam a exigência de 15, 20 ou 25 anos de exposição e a regra dos pontos para quem já era segurado antes da reforma (art. 21).
 ?? O acréscimo de 25% da grande invalidez se aplica à aposentadoria por idade? | Não. Só à aposentadoria por incapacidade permanente (art. 45; STF, Tema 1.095).
 
 # Benefícios por incapacidade e acidente
