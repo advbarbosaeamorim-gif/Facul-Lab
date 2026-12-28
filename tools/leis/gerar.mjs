@@ -36,7 +36,7 @@ const CACHE = process.env.LEIS_CACHE || os.tmpdir() + "/facul-lab-leis";
 const BAIXAR = process.argv.includes("--baixar");
 const RELATORIO = process.argv.includes("--relatorio");
 const CATALOGO = JSON.parse(readFileSync(RAIZ + "tools/leis/catalogo.json", "utf8"));
-const LEI_CURTA = 45000;            // leis com menos que isso (em caracteres) vão inteiras
+const LEI_CURTA = 60000;            // leis com menos que isso (em caracteres) vão inteiras
 mkdirSync(CACHE, { recursive: true });
 
 /* ---------- 1. baixar ---------- */

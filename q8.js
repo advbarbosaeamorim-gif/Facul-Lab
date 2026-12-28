@@ -49,7 +49,7 @@ e:"Desde a Lei 14.405/2022, o mesmo quórum de dois terços vale para mudar a de
 o:["dá-se o desdobramento da posse, tornando-se o devedor possuidor direto da coisa","o credor passa a ter a posse direta da coisa, ficando o devedor com a posse indireta","o devedor perde a posse, que só recupera depois de quitada a dívida","a propriedade é transferida definitivamente ao credor, que a devolve após o pagamento"],
 e:"A propriedade do credor é resolúvel: extingue-se com o pagamento da dívida.",f:"Art. 1.361, §2º, do CC"},
 {id:"ci53",m:"civil",t:"civ5",a:"Família",q:"Após a EC 66/2010, o casamento civil:",
-o:["pode ser dissolvido pelo divórcio sem exigência de prévia separação ou de prazo","só se dissolve após um ano de separação judicial","só se dissolve após dois anos de separação de fato","depende de comprovação de culpa"],
+o:["pode ser dissolvido pelo divórcio, sem prazo nem separação prévia","só se dissolve depois de um ano de separação judicial dos cônjuges","só se dissolve após dois anos de separação de fato","depende de comprovação de culpa"],
 e:"O STF entendeu que a separação judicial deixou de ser requisito para o divórcio (Tema 1.053).",f:"Art. 226, §6º, da CF"},
 {id:"ci54",m:"civil",t:"civ5",a:"Família",q:"Quando não houver acordo entre a mãe e o pai quanto à guarda do filho, encontrando-se ambos aptos a exercer o poder familiar:",
 o:["será aplicada a guarda compartilhada, salvo se um dos genitores declarar que não deseja a guarda","será dada a guarda unilateral à mãe","será dada a guarda à avó paterna ou à pessoa que revele melhores condições financeiras para criar o filho","o juiz decidirá por sorteio entre os genitores"],
