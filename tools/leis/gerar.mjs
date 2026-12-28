@@ -36,7 +36,7 @@ const CACHE = process.env.LEIS_CACHE || os.tmpdir() + "/facul-lab-leis";
 const BAIXAR = process.argv.includes("--baixar");
 const RELATORIO = process.argv.includes("--relatorio");
 const CATALOGO = JSON.parse(readFileSync(RAIZ + "tools/leis/catalogo.json", "utf8"));
-const LEI_CURTA = 45000;            // leis com menos que isso (em caracteres) vão inteiras
+const LEI_CURTA = 60000;            // leis com menos que isso (em caracteres) vão inteiras
 mkdirSync(CACHE, { recursive: true });
 
 /* ---------- 1. baixar ---------- */
@@ -44,7 +44,7 @@ async function baixar(url, arq, binario) {
   if (!BAIXAR && existsSync(arq)) return readFileSync(arq, binario ? undefined : "utf8");
   for (let t = 0; t < 4; t++) {
     try {
-      const r = await fetch(url, { headers: { "user-agent": "facul-lab (gerador de leis)" } });
+      const r = await fetch(url, { headers: { "user-agent": "gerador-de-leis/1.0" } });
       if (!r.ok) throw new Error("HTTP " + r.status);
       const b = Buffer.from(await r.arrayBuffer());
       writeFileSync(arq, b);

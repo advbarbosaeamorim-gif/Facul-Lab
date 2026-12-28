@@ -39,7 +39,7 @@ function dur(s){s=Math.max(0,Math.round(s||0));if(s<60)return "menos de 1 min";c
 function quando(ts){const d=new Date(ts),h=new Date();const o=new Date(h);o.setDate(h.getDate()-1);
   const hr=d.toLocaleTimeString("pt-BR",{hour:"2-digit",minute:"2-digit"});
   if(d.toDateString()===h.toDateString())return "Hoje<br>"+hr;if(d.toDateString()===o.toDateString())return "Ontem<br>"+hr;
-  return `${new Intl.DateTimeFormat("pt-BR",{day:"2-digit",month:"short",year:"numeric"}).format(d).replace(/\s?de\s?/g," ")}<br>${hr}`}
+  return `${new Intl.DateTimeFormat("pt-BR",{day:"2-digit",month:"short",year:"numeric"}).format(d).replace(/ de /g," ")}<br>${hr}`}
 function res(a){let ok=0,er=0,br=0;a.qids.forEach(id=>{const r=a.resp[id];if(r===undefined)br++;else if(r===0)ok++;else er++});return {ok,er,br,pct:a.qids.length?Math.round(ok*100/a.qids.length):0}}
 function registrar(id,c,o){const s=S.stats[id]||{n:0,ok:0,u:0};s.n++;if(c)s.ok++;s.u=c?1:0;s.t=Date.now();S.stats[id]=s;agendarQ(id,c);cadAnota(id,c,o)}
 /* questão errada volta amanhã; cada acerto na revisão adia a próxima (3, 7, 15 e 30 dias); depois de 5 acertos seguidos sai da revisão */

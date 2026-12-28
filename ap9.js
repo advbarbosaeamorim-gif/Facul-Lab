@@ -512,12 +512,12 @@ O processo do trabalho foi pensado para resolver, de forma **rápida e simples**
 !! Requisitos do vínculo = "**P-P-N-O-S**": **P**essoa física, **P**essoalidade, **N**ão eventualidade, **O**nerosidade, **S**ubordinação. Multas: **477** (atraso de **10** dias: 1 salário) e **467** (incontroversas não pagas na audiência: **50%**).
 
 ## Gratuidade e honorários
-- **Justiça gratuita:** **é facultado aos juízes conceder o benefício da justiça gratuita àqueles que perceberem salário igual ou inferior a 40% do limite máximo dos benefícios do Regime Geral de Previdência Social** (art. 790, §3º), e **à parte que comprovar insuficiência de recursos** para o pagamento das custas (§4º). O TST firmou, em incidente de recursos repetitivos, que a **declaração de hipossuficiência** firmada pela pessoa natural basta para a concessão, cabendo à parte contrária provar o contrário (Tema 21 do TST).
+- **Justiça gratuita:** o juiz pode concedê-la a requerimento ou de ofício (art. 790, §3º). Nas ações ajuizadas a partir de **16/9/2026**, presume-se a falta de recursos de quem recebe **até R$ 5 mil por mês** ou é atendido pela **Defensoria Pública**; quem ganha mais precisa **comprovar** que não pode pagar as custas (§4º). Esses critérios são do STF, que declarou **inconstitucionais** o limite de 40% do teto do RGPS e o item I da Súmula 463 do TST, que aceitava a simples declaração (**ADC 80**). Na peça, diga quanto o cliente ganha e junte o **comprovante de renda**.
 - **Honorários de sucumbência:** **ao advogado, ainda que atue em causa própria, serão devidos honorários de sucumbência, fixados entre o mínimo de 5% e o máximo de 15% sobre o valor que resultar da liquidação da sentença, do proveito econômico obtido ou, não sendo possível mensurá-lo, sobre o valor atualizado da causa** (art. 791-A). **Na hipótese de procedência parcial, o juízo arbitrará honorários de sucumbência recíproca, vedada a compensação entre os honorários** (§3º).
 - **Beneficiário da gratuidade:** o STF declarou **inconstitucional** a regra que permitia descontar os honorários de sucumbência e os periciais dos créditos obtidos pelo trabalhador beneficiário da justiça gratuita (ADI 5.766). Os honorários sucumbenciais ficam sob **condição suspensiva** de exigibilidade por **2 anos**, e só podem ser cobrados se o credor provar que deixou de existir a situação de insuficiência de recursos (art. 791-A, §4º, na parte mantida).
 
 ## Exemplo de estrutura
-> Caso: Pedro trabalhou de 2/3/2020 a 10/2/2026 como motorista da empresa Rota Ltda., em Duque de Caxias, sem carteira assinada, das 7h às 19h, de segunda a sábado, recebendo R$ 3.000 por mês. Foi dispensado sem receber nada. A peça é a **reclamação trabalhista**, pelo rito **ordinário** (o valor passa de 40 salários mínimos), endereçada à "Vara do Trabalho de Duque de Caxias". Fatos: admissão, função, salário, jornada, dispensa. Fundamentos e pedidos, **cada um com valor**: (1) **reconhecimento do vínculo** (arts. 2º e 3º) e anotação da CTPS; (2) **aviso prévio** proporcional; (3) **13º** e **férias com 1/3** de todo o período; (4) **FGTS** de todo o período com **40%**; (5) **horas extras** acima da 8ª diária e da 44ª semanal, com adicional de 50% e reflexos; (6) **multas dos arts. 477 e 467**; (7) guias do **seguro-desemprego** ou indenização substitutiva; (8) **justiça gratuita**; (9) **honorários de sucumbência** de 5% a 15%. Atenção à **prescrição**: Pedro ajuizou a ação dentro de 2 anos do fim do contrato e pode cobrar os créditos dos 5 anos anteriores ao ajuizamento.
+> Caso: Pedro trabalhou de 2/3/2020 a 10/2/2026 como motorista da empresa Rota Ltda., em Duque de Caxias, sem carteira assinada, das 7h às 19h, de segunda a sábado, recebendo R$ 3.000 por mês. Foi dispensado sem receber nada. A peça é a **reclamação trabalhista**, pelo rito **ordinário** (o valor passa de 40 salários mínimos), endereçada à "Vara do Trabalho de Duque de Caxias". Fatos: admissão, função, salário, jornada, dispensa. Fundamentos e pedidos, **cada um com valor**: (1) **reconhecimento do vínculo** (arts. 2º e 3º) e anotação da CTPS; (2) **aviso prévio** proporcional; (3) **13º** e **férias com 1/3** de todo o período; (4) **FGTS** de todo o período com **40%**; (5) **horas extras** acima da 8ª diária e da 44ª semanal, com adicional de 50% e reflexos; (6) **multas dos arts. 477 e 467**; (7) guias do **seguro-desemprego** ou indenização substitutiva; (8) **justiça gratuita**, porque ele recebia menos de R$ 5 mil por mês (ADC 80); (9) **honorários de sucumbência** de 5% a 15%. Atenção à **prescrição**: Pedro ajuizou a ação dentro de 2 anos do fim do contrato e pode cobrar os créditos dos 5 anos anteriores ao ajuizamento.
 
 ?? Quais são os requisitos da reclamação trabalhista escrita? | Designação do juízo, qualificação das partes, breve exposição dos fatos, pedido certo, determinado e com indicação de valor, data e assinatura (art. 840, §1º).
 ?? O que acontece com o pedido sem valor? | É extinto sem resolução do mérito (art. 840, §3º).
@@ -547,8 +547,11 @@ O processo do trabalho foi pensado para resolver, de forma **rápida e simples**
 
 ## Prescrição trabalhista
 - **Prescrição quinquenal e bienal:** **são direitos dos trabalhadores urbanos e rurais ação, quanto aos créditos resultantes das relações de trabalho, com prazo prescricional de 5 anos para os trabalhadores urbanos e rurais, até o limite de 2 anos após a extinção do contrato de trabalho** (art. 7º, XXIX, da Constituição; art. 11 da CLT).
-- **Prestações sucessivas:** **tratando-se de pretensão que envolva pedido de prestações sucessivas decorrente de alteração ou descumprimento do pactuado, a prescrição é total, exceto quando o direito à parcela esteja também assegurado por preceito de lei** (art. 11, §2º; Súmula 294 do TST).
-- **Interrupção:** **a ação trabalhista, ainda que arquivada, interrompe a prescrição somente em relação aos pedidos idênticos** (Súmula 268 do TST; art. 11, §3º).
+- **Prestações sucessivas:** **tratando-se de pretensão que envolva pedido de prestações sucessivas decorrente de alteração ou descumprimento do pactuado, a prescrição é total, exceto quando o direito à parcela esteja também assegurado por preceito de lei** (art. 11, §2º).
+- **Interrupção:** só ocorre com o **ajuizamento da reclamação trabalhista**, mesmo em juízo incompetente e ainda que ela seja extinta sem resolução do mérito, e vale **apenas para os pedidos idênticos** (art. 11, §3º).
+
+> Atenção: as **Súmulas 268 e 294 do TST**, que traziam essas duas regras, foram **canceladas em 30/6/2025**, porque o texto já está na CLT. Na peça, cite o **art. 11, §§2º e 3º**.
+
 - **FGTS:** desde o julgamento do STF no ARE 709.212, o prazo para cobrar depósitos de FGTS não recolhidos é de **5 anos** (Súmula 362 do TST, que traz regra de transição).
 - **Prescrição intercorrente:** **ocorre a prescrição intercorrente no processo do trabalho no prazo de 2 anos**, cuja fluência se inicia **quando o exequente deixa de cumprir determinação judicial no curso da execução**; pode ser declarada **de ofício** (art. 11-A).
 
@@ -569,7 +572,7 @@ O processo do trabalho foi pensado para resolver, de forma **rápida e simples**
 ?? O preposto precisa ser empregado da reclamada? | Não (art. 843, §3º).
 ?? Até quando a reclamada pode apresentar contestação escrita no processo eletrônico? | Até a audiência (art. 847, parágrafo único).
 ?? Qual é o prazo da exceção de incompetência territorial? | 5 dias a contar da notificação, antes da audiência (art. 800).
-?? A ação arquivada interrompe a prescrição? | Sim, mas só em relação aos pedidos idênticos (Súmula 268 do TST).
+?? A ação arquivada interrompe a prescrição? | Sim, mas só em relação aos pedidos idênticos (art. 11, §3º, da CLT).
 ?? Qual é o prazo da prescrição intercorrente na Justiça do Trabalho? | 2 anos, a partir do descumprimento de determinação judicial pelo exequente (art. 11-A).
 
 # Os recursos trabalhistas
@@ -677,10 +680,10 @@ O processo do trabalho foi pensado para resolver, de forma **rápida e simples**
 * Escolha da peça: mapa; pistas do enunciado; 8 para recorrer, 5 para embargar
 * Reclamação: competência (art. 114 da CF; ADI 3.395; art. 651); art. 840, §1º; pedido com valor (extinção); ritos 2-40 (testemunhas 2, 3 e 6)
 * Pedidos: vínculo P-P-N-O-S; verbas rescisórias; multas 477 e 467; horas extras (art. 74, §2º; Súmula 338); adicionais (noturno, insalubridade, periculosidade, não cumulam); rescisão indireta; dano extrapatrimonial (ADIs 6.050 e outras)
-* Gratuidade e honorários: 40% do teto; declaração (Tema 21 do TST); 5% a 15%; sucumbência recíproca; ADI 5.766 (condição suspensiva de 2 anos)
+* Gratuidade e honorários: presunção até R$ 5 mil por mês (ADC 80); acima, comprovar; 5% a 15%; sucumbência recíproca; ADI 5.766 (condição suspensiva de 2 anos)
 * Audiência: 5 dias de antecedência; preposto não empregado; arquivamento x revelia; custas do ausente; advogado presente salva a defesa; conciliação em dois momentos
 * Contestação: 20 minutos ou escrita até a audiência; desistência só com consentimento; exceção territorial em 5 dias; compensação (Súmula 18); ônus da prova; reconvenção
-* Prescrição: 5 e 2 anos; prestações sucessivas (Súmula 294); arquivamento interrompe pedidos idênticos (Súmula 268); FGTS (Súmula 362); intercorrente 2 anos
+* Prescrição: 5 e 2 anos; prestações sucessivas (art. 11, §2º); ação arquivada interrompe para pedidos idênticos (art. 11, §3º); FGTS (Súmula 362); intercorrente 2 anos
 * Recursos: interlocutórias irrecorríveis (Súmula 214; MS na tutela, Súmula 414); efeito devolutivo; RO (duas peças; sumaríssimo); RR (alíneas; prequestionamento; sumaríssimo; transcendência); embargos no TST; AP; AI; ED 5 dias (interrompem)
 * Preparo: custas 2%; depósito do empregador; Súmula 128; metade para pequenos; isenções; fiança ou seguro; insuficiência com 5 dias (OJ 140)
 * Execução: títulos; de ofício sem advogado; cálculos em 8 dias; ADCs 58 e 59 e Lei 14.905; 48 horas; garantia; protesto em 45 dias; embargos 5 dias com garantia; agravo de petição delimitado; desconsideração (art. 855-A)
@@ -894,11 +897,12 @@ Na 2ª fase de Constitucional, a FGV também cobra **ADI, ADC e ADPF**, com o cl
 - **Dolo:** **consideram-se atos de improbidade administrativa as condutas dolosas tipificadas nos arts. 9º, 10 e 11 desta Lei** (art. 1º, §1º). **Considera-se dolo a vontade livre e consciente de alcançar o resultado ilícito tipificado**, não bastando a voluntariedade do agente (art. 1º, §2º). **A mera nomeação ou indicação política não configura improbidade** sem dolo com finalidade ilícita (art. 11, §5º). Desde a Lei 14.230/2021, **não existe mais improbidade culposa**.
 - **Espécies:** **enriquecimento ilícito** (art. 9º), **lesão ao erário** (art. 10) e **violação aos princípios** da Administração (art. 11, agora com rol **taxativo** de condutas).
 - **Legitimidade:** a lei atribuiu a ação ao **Ministério Público**, mas o STF restabeleceu a **legitimidade concorrente da pessoa jurídica interessada** (ADIs 7.042 e 7.043).
-- **Prescrição:** **8 anos**, contados a partir da ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência (art. 23), com prescrição intercorrente de **4 anos** (art. 23, §§4º e 5º).
-- **Direito intertemporal:** **a norma benéfica da Lei 14.230/2021, que revogou a modalidade culposa do ato de improbidade administrativa, é retroativa** para os atos praticados na vigência do texto anterior **sem condenação transitada em julgado**; mas **o novo regime prescricional é irretroativo** (STF, Tema 1.199).
+- **Prescrição:** **8 anos**, contados a partir da ocorrência do fato ou, no caso de infrações permanentes, do dia em que cessou a permanência (art. 23). Depois de cada interrupção (§4º), o prazo recomeça **por inteiro**, com teto de **20 anos**: o STF declarou inconstitucional a contagem pela metade do §5º (ADIs 7.156 e 7.236, 2026).
+- **Direito intertemporal:** o fim da modalidade culposa **não atinge a coisa julgada**, mas vale para os atos antigos **sem condenação transitada em julgado**, cabendo ao juiz analisar se houve dolo. **O novo regime de prescrição é irretroativo** (STF, Tema 1.199).
+- **Outros pontos do STF em 2026:** a **perda da função** pode alcançar outros vínculos do agente; a **indisponibilidade de bens** depende só de indícios fortes; e a **absolvição criminal** só encerra a ação quando reconhece que o fato não existiu, que o réu não foi o autor ou que havia excludente (ADIs 7.156 e 7.236).
 - **Defesa:** a contestação costuma atacar a **ausência de dolo específico**, a **atipicidade** da conduta (rol taxativo do art. 11), a **prescrição** e a **desproporcionalidade** das sanções.
 
-!! Improbidade hoje: **só dolosa** (dolo **específico**); art. 11 **taxativo**; MP **e** pessoa jurídica lesada (ADIs 7.042 e 7.043); prescrição de **8 anos** (intercorrente de **4**); fim da culposa **retroage** sem trânsito, prescrição nova **não** (Tema 1.199).
+!! Improbidade hoje: **só dolosa** (dolo **específico**); art. 11 **taxativo**; MP **e** pessoa jurídica lesada (ADIs 7.042 e 7.043); prescrição de **8 anos** (recomeça por inteiro, teto de **20**); fim da culposa vale para quem **não tem condenação transitada**, prescrição nova **não retroage** (Tema 1.199).
 
 > Exemplo: um ônibus de uma **concessionária** de transporte municipal atropela um pedestre, que não era passageiro. A vítima ajuíza ação de indenização contra a **concessionária**, que responde de forma **objetiva** também perante **terceiros não usuários** (art. 37, §6º). Não precisa provar culpa: basta **conduta, dano e nexo causal**. Não pode processar diretamente o motorista (**dupla garantia**); a concessionária terá **regresso** contra ele se houver dolo ou culpa. O prazo é de **5 anos**.
 
@@ -953,7 +957,7 @@ Na petição, **peça expressamente** a suspensão da exigibilidade com base no 
 
 ## Compensação
 - **O mandado de segurança constitui ação adequada para a declaração do direito à compensação tributária** (Súmula 213 do STJ). Mas **o mandado de segurança não é a via adequada para convalidar a compensação tributária realizada pelo contribuinte** por conta própria (Súmula 460 do STJ).
-- **É vedada a compensação mediante o aproveitamento de tributo, objeto de contestação judicial pelo sujeito passivo, antes do trânsito em julgado da respectiva decisão judicial** (art. 170-A do CTN). Por isso, **a compensação de créditos tributários não pode ser deferida em ação cautelar ou por medida liminar cautelar ou antecipatória** (Súmula 212 do STJ).
+- **É vedada a compensação mediante o aproveitamento de tributo, objeto de contestação judicial pelo sujeito passivo, antes do trânsito em julgado da respectiva decisão judicial** (art. 170-A do CTN). A **Súmula 212 do STJ**, que proibia a compensação por liminar, foi **cancelada em 2022**, porque o STF julgou inconstitucional essa proibição (ADI 4.296). Não a cite na peça.
 
 ## Teses tributárias frequentes
 - **Legalidade:** é vedado **exigir ou aumentar tributo sem lei que o estabeleça** (art. 150, I, da Constituição).
@@ -986,7 +990,7 @@ Na petição, **peça expressamente** a suspensão da exigibilidade com base no 
 * Atos e processo: elementos e vícios; motivos determinantes; Súmula 473; decadência de 5 anos (art. 54 da Lei 9.784); controle de legalidade; recurso em 10 dias e 3 instâncias; SV 21
 * Servidores e concursos: art. 41; SV 5; Súmula 665; Tema 161; SVs 43 e 44; Súmula 683
 * Licitações: modalidades; impugnação 3 dias úteis antes; recurso 3 dias úteis; intenção imediata; cláusulas exorbitantes e equilíbrio; art. 151
-* Improbidade: só dolosa; art. 11 taxativo; MP e pessoa jurídica (ADIs 7.042 e 7.043); 8 anos e intercorrente 4; Tema 1.199
+* Improbidade: só dolosa; art. 11 taxativo; MP e pessoa jurídica (ADIs 7.042 e 7.043); 8 anos, recomeça por inteiro, teto de 20 (ADIs 7.156 e 7.236); Tema 1.199
 * Tributário: declaratória x anulatória (SV 28); repetição (5 anos; art. 166; Súmulas 162, 188 e 461); consignação (art. 164); execução fiscal (5 dias; garantia; embargos 30 dias; exceção de pré-executividade; Súmulas 392 e 314; Tema 1.184)
 * Exigibilidade e compensação: art. 151 MO-DE-RE-CO-LI-PA; certidão positiva com efeitos de negativa; Súmulas 212, 213 e 460; art. 170-A
 * Teses: legalidade; irretroatividade; anterioridades e exceções; imunidades (SVs 52 e 57); decadência (arts. 173 e 150, §4º); prescrição (art. 174; LC 208/2024); sócio (Súmulas 430 e 435)`

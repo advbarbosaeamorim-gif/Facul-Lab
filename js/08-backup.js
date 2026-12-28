@@ -23,7 +23,7 @@ function bkResumo(o){o=o||{};const n=x=>Object.keys(x||{}).length;
 const BK_ITENS=[["q","Questões respondidas","ok","var(--nv1)"],["sim","Simulados e listas","recibo","var(--nv2)"],["dias","Dias de estudo","chama","var(--nv4)"],
  ["cards","Cartões em revisão","cartas","var(--nv6)"],["lidos","Temas lidos","livro","var(--nv7)"],["fav","Favoritos e anotações","marcador","var(--nv3)"],["ovos","Segredos achados","estrela","var(--nv5)"]];
 const bkNum=v=>Number(v||0).toLocaleString("pt-BR");
-function bkQuando(ts){if(!ts)return "";return new Intl.DateTimeFormat("pt-BR",{day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"}).format(new Date(ts)).replace(/\s?de\s?/g," ")}
+function bkQuando(ts){if(!ts)return "";return new Intl.DateTimeFormat("pt-BR",{day:"2-digit",month:"short",year:"numeric",hour:"2-digit",minute:"2-digit"}).format(new Date(ts)).replace(/ de /g," ")}
 function bkIdade(){const u=S.bk&&S.bk.ult;if(!u)return {cls:"nunca",txt:"Você ainda não fez nenhum backup."};
  const d=Math.round((inicioDia()-inicioDia(u))/864e5);const q=d<=0?"hoje":d===1?"ontem":`há ${d} dias`;
  return {cls:d>7?"velho":"ok",d,q,txt:d>7?`Seu último backup foi <b>${q}</b>. Que tal salvar um novo?`:`Último backup: <b>${q}</b>. Seu progresso está guardado.`}}

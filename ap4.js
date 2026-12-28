@@ -1187,24 +1187,26 @@ Esse é um ponto que mudou duas vezes em poucos anos:
 
 No dano **simples** e no qualificado por **motivo egoístico ou prejuízo considerável**, a ação penal é **privada** (art. 167).
 
-## Imunidades nos crimes patrimoniais
-Por razões de **política criminal** (preservar a harmonia familiar), a lei prevê imunidades nos crimes contra o patrimônio praticados entre familiares:
-- **Imunidade absoluta** (art. 181): é **isento de pena** quem comete qualquer dos crimes contra o patrimônio em prejuízo do **cônjuge, na constância da sociedade conjugal**, ou de **ascendente ou descendente**, seja o parentesco legítimo ou ilegítimo, seja civil ou natural.
-- **Imunidade relativa** (art. 182): somente se procede mediante **representação**, se o crime é cometido em prejuízo do cônjuge **desquitado ou judicialmente separado**, de **irmão**, legítimo ou ilegítimo, ou de **tio ou sobrinho, com quem o agente coabita**.
+## Crimes patrimoniais entre familiares
+O Código Penal de 1940 protegia quem cometia crime contra o patrimônio de alguém da própria família:
+- **Isenção de pena** (art. 181, a **imunidade absoluta** ou escusa absolutória): crime contra o **cônjuge, na constância da sociedade conjugal**, ou contra **ascendente ou descendente**.
+- **Representação da vítima** (art. 182, a **imunidade relativa**): crime contra o cônjuge **separado judicialmente**, contra o **irmão** ou contra o **tio ou sobrinho com quem o agente mora**.
 
-**Não se aplicam** as imunidades (art. 183):
-- se o crime é de **roubo ou de extorsão**, ou, em geral, quando haja emprego de **grave ameaça ou violência à pessoa**;
-- ao **estranho** que participa do crime;
-- se o crime é praticado contra pessoa com idade **igual ou superior a 60 anos**.
+> Atenção: em **18/11/2026**, o STF decidiu, por unanimidade, que essas duas regras são **incompatíveis com a Constituição** (**ADPFs 1.185 e 1.241**), porque deixavam a violência patrimonial dentro de casa sem resposta. Hoje, quem furta o pai, a esposa ou o irmão **responde pelo crime**, e o parentesco não faz mais a ação depender de representação.
 
-!! Imunidades: **absoluta** = cônjuge (casado), pais, avós, filhos, netos (**isento**); **relativa** = irmão, ex-cônjuge separado, tio ou sobrinho que mora junto (**representação**). **Nunca** com violência, para o estranho ou contra idoso de **60+**.
+A decisão vale **do julgamento em diante**. Por isso, as regras antigas ainda aparecem em casos anteriores a essa data, sempre com os limites do art. 183. Elas **nunca valeram**:
+- para o **roubo**, a **extorsão** ou outro crime com **violência ou grave ameaça à pessoa**;
+- para o **estranho** que participa do crime;
+- quando a vítima tinha **60 anos ou mais**.
 
-> Exemplo: Bia, de 25 anos, furta R$ 2 mil da carteira do pai, de 55 anos. Ela é **isenta de pena** (art. 181, II). Se o pai tivesse 62 anos, ela responderia normalmente pelo furto (art. 183, III). Se ela tivesse contado com a ajuda de um amigo, o amigo responderia pelo furto, porque a imunidade não alcança o estranho (art. 183, II).
+!! Furto na família hoje: **é crime, tem pena e não depende de representação** (STF, 18/11/2026). Antes: cônjuge, pais e filhos = **isento**; irmão, separado, tio ou sobrinho que mora junto = **representação**.
+
+> Exemplo: Bia, de 25 anos, furta R$ 2 mil da carteira do pai, de 55 anos, com a ajuda de um amigo. Se o furto foi em outubro de 2026, ela fica **isenta de pena** (art. 181, II), mas o amigo responde, porque a isenção nunca alcançou o estranho (art. 183, II). Se o furto foi em dezembro de 2026, **os dois respondem**.
 
 ?? Qual é a pena da receptação simples após a Lei 15.397/2026? | Reclusão de 2 a 6 anos e multa (art. 180).
 ?? A receptação depende de o autor do crime anterior ser identificado e punido? | Não. É punível ainda que desconhecido ou isento de pena o autor do crime anterior (art. 180, §4º).
-?? O filho que furta o pai de 65 anos é isento de pena? | Não. As imunidades não se aplicam se a vítima tem 60 anos ou mais (art. 183, III).
-?? O irmão que furta o irmão responde pelo crime? | Sim, mas a ação depende de representação (imunidade relativa, art. 182, II).
+?? O filho que furta o pai é isento de pena? | Não mais. Em 18/11/2026, o STF decidiu que a isenção do art. 181 é incompatível com a Constituição (ADPFs 1.185 e 1.241). Antes disso, a isenção já não valia se o pai tivesse 60 anos ou mais (art. 183, III).
+?? O irmão que furta o irmão responde pelo crime? | Sim, e a ação não depende mais de representação: o STF também afastou o art. 182, com efeitos a partir de 18/11/2026 (ADPFs 1.185 e 1.241).
 
 # Crimes contra a dignidade sexual
 ## Estupro (art. 213)
@@ -1495,7 +1497,7 @@ A **Lei 15.402/2026** incluiu duas regras de aplicação da pena para os crimes 
 * Lesões: leve; grave (30-PE-DE-A); gravíssima; seguida de morte; §13 mulher; Súmulas 542, 588 e 589
 * Honra: calúnia (crime falso); difamação (fato); injúria (insulto); exceção da verdade; retratação; triplo na internet; injúria racial na Lei 7.716
 * Liberdade: ameaça (§1º mulher); bullying; perseguição; violência psicológica; sequestro; trabalho escravo
-* Patrimônio: furto (1 a 6; celular 4 a 10; noturno metade); roubo (6 a 10; majorantes; latrocínio 24 a 30); extorsão (Súmula 96); apropriação; estelionato (incondicionado desde 2026); receptação (2 a 6); imunidades
+* Patrimônio: furto (1 a 6; celular 4 a 10; noturno metade); roubo (6 a 10; majorantes; latrocínio 24 a 30); extorsão (Súmula 96); apropriação; estelionato (incondicionado desde 2026); receptação (2 a 6); furto na família agora tem pena (ADPFs 1.185 e 1.241)
 * Dignidade sexual: estupro; vulnerável 10 a 18 (presunção absoluta; Súmula 593); 218, 218-A, 218-B; nome público após condenação; fraude; importunação; assédio; ação incondicionada
 * Fé pública: falsidade material x ideológica; uso de documento falso; falsa identidade (Súmula 522); moeda falsa (Súmula 73)
 * Administração: funcionário público (art. 327); peculato (culposo e reparação); concussão (exigir); corrupção passiva (pedir) e ativa (oferecer); prevaricação; desacato; denunciação caluniosa; falso testemunho
@@ -1991,6 +1993,7 @@ A **multa (astreinte)** (art. 537):
 - deve ser **suficiente e compatível** com a obrigação, com prazo razoável para cumprimento;
 - o juiz poderá, de ofício ou a requerimento, **modificar o valor ou a periodicidade da multa vincenda** ou **excluí-la**, caso verifique que se tornou insuficiente ou excessiva (art. 537, §1º);
 - o valor da multa será **devido ao exequente** (art. 537, §2º);
+- para cobrar a multa, é preciso que o devedor tenha sido antes **intimado pessoalmente** para cumprir a obrigação (Súmula 410 e Tema 1.296 do STJ);
 - a decisão que fixa a multa é passível de **cumprimento provisório**, devendo ser depositada em juízo, permitido o **levantamento** do valor após o **trânsito em julgado** da sentença favorável à parte (art. 537, §3º).
 
 > Atenção: além das medidas típicas, o juiz pode determinar **medidas executivas atípicas** (art. 139, IV), como a **suspensão da CNH** ou a **apreensão do passaporte** do devedor. O STF considerou o dispositivo **constitucional** (ADI 5.941, 2023), desde que as medidas sejam aplicadas de forma **fundamentada, proporcional e subsidiária**, respeitando os direitos fundamentais.
@@ -2890,9 +2893,19 @@ Após a Lei 14.230/2021, os atos de improbidade **exigem dolo**: **não há mais
 
 ## Ação, prescrição e acordo
 - A ação de improbidade pode ser proposta pelo **Ministério Público** e, segundo o STF (ADIs 7.042 e 7.043), também pela **pessoa jurídica interessada** (o ente lesado), que a Lei 14.230/2021 havia excluído.
-- A ação para a aplicação das sanções **prescreve em 8 anos**, contados a partir da **ocorrência do fato** ou, no caso de infrações permanentes, do dia em que cessou a permanência (art. 23). Interrompida a prescrição (por exemplo, pelo ajuizamento da ação), o prazo recomeça a correr **pela metade** (4 anos), a chamada **prescrição intercorrente** (art. 23, §5º).
-- O Ministério Público poderá celebrar **acordo de não persecução civil**, desde que dele advenham, ao menos, o **integral ressarcimento do dano** e a reversão à pessoa jurídica lesada da vantagem indevida obtida (art. 17-B).
-- A **indisponibilidade de bens** exige a demonstração de **perigo de dano irreparável** ou de risco ao resultado útil do processo (art. 16, §3º). Antes, a jurisprudência o presumia.
+- A ação para a aplicação das sanções **prescreve em 8 anos**, contados a partir da **ocorrência do fato** ou, no caso de infrações permanentes, do dia em que cessou a permanência (art. 23). Interrompida a prescrição (por exemplo, pelo ajuizamento da ação ou pela sentença condenatória), o prazo **recomeça por inteiro**: mais 8 anos. A lei mandava contar só a metade (art. 23, §5º), mas o STF declarou essa redução **inconstitucional** e fixou um **teto de 20 anos** (ADIs 7.156 e 7.236).
+- O Ministério Público poderá celebrar **acordo de não persecução civil**, desde que dele advenham, ao menos, o **integral ressarcimento do dano** e a reversão à pessoa jurídica lesada da vantagem indevida obtida (art. 17-B). Para calcular o dano, a lei mandava ouvir o **Tribunal de Contas** (§3º); o STF afastou essa exigência.
+- Para a **indisponibilidade de bens**, bastam **indícios fortes** do ato de improbidade, em decisão fundamentada. A lei exigia também a prova do **perigo de dano irreparável** (art. 16, §3º), mas o STF declarou essa exigência inconstitucional.
+
+## O que o STF decidiu em 2026
+Em 1º de julho de 2026, o STF terminou de julgar as mudanças que a Lei 14.230/2021 fez na improbidade (**ADIs 7.156 e 7.236**):
+|Ponto|O que a lei dizia|Como ficou|
+|Dolo e lista do art. 11|só há improbidade dolosa; rol taxativo|**mantidos**|
+|Prazo depois da interrupção (art. 23, §5º)|recomeça pela metade|recomeça **por inteiro**, com teto de **20 anos**|
+|Perda da função (art. 12, §1º)|em regra, só o vínculo da época do fato|pode alcançar **outros vínculos**, conforme o caso|
+|Indisponibilidade de bens (art. 16, §3º)|dependia de prova do perigo de dano|bastam **indícios fortes**|
+|Tipo indicado na inicial (art. 17, §§10-C e 10-D)|prendia o juiz|o juiz pode **reclassificar** o ato|
+|Absolvição criminal (art. 21, §4º)|impedia a ação de improbidade|só impede se reconhecer que o **fato não existiu**, que o réu **não foi o autor** ou que havia **excludente**, como a legítima defesa|
 
 ## Tema 1.199 do STF
 O STF decidiu, no **Tema 1.199** (2022), que:
@@ -2901,12 +2914,13 @@ O STF decidiu, no **Tema 1.199** (2022), que:
 - a nova lei aplica-se aos atos de improbidade culposos praticados na vigência do texto anterior, **sem condenação transitada em julgado**, cabendo ao juízo competente analisar eventual dolo por parte do agente;
 - o **novo regime prescricional** é **irretroativo**, aplicando-se os novos marcos temporais a partir da publicação da lei.
 
-!! Improbidade hoje = "**D-8-3**": só com **D**olo, prescreve em **8** anos (intercorrente em 4), **3** tipos de ato. Revogação da forma culposa **não** atinge a **coisa julgada** (Tema 1.199).
+!! Improbidade hoje = "**D-8-20-3**": só com **D**olo, prescreve em **8** anos (recomeça por inteiro, com teto de **20**), **3** tipos de ato. Revogação da forma culposa **não** atinge a **coisa julgada** (Tema 1.199).
 
 > Exemplo: um prefeito contrata, sem licitação e fora das hipóteses legais, a empresa do cunhado por um preço acima do mercado. Se ficar provado o **dolo** de lesar o erário, há ato de **prejuízo ao erário** (art. 10), com suspensão dos direitos políticos de até 12 anos. Se o prefeito tivesse apenas errado na interpretação de uma norma controvertida, sem intenção ilícita, **não haveria improbidade** (art. 1º, §§2º e 8º).
 
 ?? Ainda existe improbidade culposa? | Não. Desde a Lei 14.230/2021, todos os atos de improbidade exigem dolo.
-?? Qual é o prazo prescricional da ação de improbidade? | 8 anos, contados da ocorrência do fato (art. 23), com prescrição intercorrente de 4 anos após a interrupção.
+?? Qual é o prazo prescricional da ação de improbidade? | 8 anos, contados da ocorrência do fato (art. 23). Depois de uma interrupção, o prazo recomeça por inteiro, com teto de 20 anos (STF, ADIs 7.156 e 7.236).
+?? Para bloquear os bens do réu na improbidade, é preciso provar perigo de dano? | Não. Desde julho de 2026, bastam indícios fortes do ato, em decisão fundamentada (STF, ADIs 7.156 e 7.236).
 ?? Quem condenado por improbidade culposa, com trânsito em julgado antes de 2021, pode pedir a revisão com base na nova lei? | Não. A revogação da modalidade culposa não retroage para atingir a coisa julgada (STF, Tema 1.199).
 ?? O ato de improbidade por violação de princípios leva à perda da função pública? | Não. As sanções do art. 11 são multa de até 24 vezes a remuneração e proibição de contratar por até 4 anos.
 
@@ -2953,7 +2967,7 @@ Súmulas e teses sobre o controle pelo Tribunal de Contas:
 * Serviços: serviço adequado; corte (§§3º e 4º); concessão x permissão; encampação x caducidade x rescisão; PPP 10-5-35
 * Bens públicos: uso comum, especial, dominicais; inalienáveis, impenhoráveis, imprescritíveis; Súmula 619 do STJ
 * Propriedade: desapropriação (5 anos; urgência; indireta; tredestinação; retrocessão); urbana; rural; confisco (art. 243); requisição; servidão; limitação; tombamento
-* Improbidade: só dolo; 3 tipos (14, 12, 4); 8 anos; ANPC; Tema 1.199
+* Improbidade: só dolo; 3 tipos (14, 12, 4); 8 anos, recomeça por inteiro, teto de 20 (ADIs 7.156 e 7.236); ANPC; Tema 1.199
 * Processo e controle: Lei 9.784 (30, 5, 10, 3 instâncias); SV 21; controle interno, externo (SV 3; Tema 445) e judicial; Lei Anticorrupção; LAI (20+10)`,
 
 emp:`# A teoria da empresa

@@ -1277,8 +1277,12 @@ Mas ele tem limites. Segundo a **Súmula 425 do TST**, **o jus postulandi das pa
 **É facultado ao empregador fazer-se substituir pelo gerente, ou qualquer outro preposto que tenha conhecimento do fato, e cujas declarações obrigarão o proponente** (art. 843, §1º). Após a Reforma Trabalhista, **o preposto não precisa ser empregado da parte reclamada** (art. 843, §3º). O preposto deve conhecer os fatos: se disser que não sabe, isso pode gerar **confissão ficta** quanto aos fatos que ele desconhece.
 
 ## Justiça gratuita
-- É facultado aos juízes conceder, **a requerimento ou de ofício**, o benefício da **justiça gratuita** àqueles que perceberem salário **igual ou inferior a 40% do limite máximo dos benefícios do Regime Geral de Previdência Social** (art. 790, §3º).
-- O benefício será concedido também à parte que **comprovar insuficiência de recursos** para o pagamento das custas do processo (art. 790, §4º). O TST admite que a **declaração de hipossuficiência** firmada pela pessoa natural sirva como prova, salvo impugnação com prova em contrário.
+- O juiz pode conceder a **justiça gratuita**, **a requerimento ou de ofício**, a quem não tem recursos para pagar as custas do processo (art. 790, §§3º e 4º).
+- **Quem tem a falta de recursos presumida:** quem recebe **até R$ 5 mil por mês** ou é atendido pela **Defensoria Pública**. A CLT falava em salário de até 40% do teto do RGPS, mas o STF declarou essa parte **inconstitucional** (**ADC 80**, setembro de 2026) e fixou esse valor até o Congresso aprovar outra regra.
+- **Quem ganha mais** também pode ter o benefício, mas precisa **comprovar a insuficiência de recursos** (art. 790, §4º). A simples **declaração de hipossuficiência** não basta mais: na mesma decisão, o STF declarou inconstitucional o item I da Súmula 463 do TST.
+- A presunção é **relativa**: o juiz pode pedir documentos e negar o benefício se o patrimônio ou a renda da família for incompatível com ele.
+
+> Atenção: esses critérios valem para as ações ajuizadas a partir de **16/9/2026**. As anteriores seguem as regras antigas.
 
 ## Honorários de sucumbência
 Após a Reforma Trabalhista, passaram a ser devidos **honorários advocatícios de sucumbência** no processo do trabalho, fixados entre o mínimo de **5%** e o máximo de **15%** sobre o valor que resultar da liquidação da sentença, do proveito econômico obtido ou, não sendo possível mensurá-lo, sobre o valor atualizado da causa (art. 791-A). Na procedência parcial, o juízo arbitrará **honorários de sucumbência recíproca**, **vedada a compensação** entre os honorários (art. 791-A, §3º).
@@ -1290,11 +1294,12 @@ O STF, na **ADI 5.766** (2021), declarou **inconstitucionais** as regras que per
 ## Custas
 Nos dissídios individuais e nos dissídios coletivos, nas ações e procedimentos de competência da Justiça do Trabalho, as **custas** relativas ao processo de conhecimento incidirão à base de **2%**, com valor mínimo e máximo fixados em lei (art. 789). As custas são pagas **pelo vencido**, após o trânsito em julgado da decisão. **No caso de recurso, as custas serão pagas e comprovadas dentro do prazo recursal** (art. 789, §1º).
 
-!! Percentuais da CLT = "**40 / 5-15 / 2**": gratuidade até **40%** do teto do RGPS; honorários de **5% a 15%**; custas de **2%**.
+!! Números para guardar = "**5 mil / 5-15 / 2**": falta de recursos presumida até **R$ 5 mil** por mês (ADC 80); honorários de **5% a 15%**; custas de **2%**.
 
 ?? O empregado pode interpor recurso de revista no TST sem advogado? | Não. O jus postulandi limita-se às Varas e aos TRTs (Súmula 425 do TST).
 ?? O preposto precisa ser empregado da empresa? | Não, desde a Reforma Trabalhista (art. 843, §3º).
 ?? Qual é a faixa dos honorários de sucumbência no processo do trabalho? | De 5% a 15% (art. 791-A).
+?? Quem ganha R$ 7 mil por mês pode ter justiça gratuita na Justiça do Trabalho? | Pode, desde que comprove que não tem recursos para pagar as custas. A presunção vai só até R$ 5 mil por mês (STF, ADC 80).
 ?? O beneficiário da justiça gratuita paga honorários de sucumbência com os créditos obtidos no processo? | Não. O STF declarou inconstitucional essa regra (ADI 5.766); as obrigações ficam sob condição suspensiva por 2 anos.
 
 # A reclamação trabalhista
@@ -1553,7 +1558,7 @@ A decisão no dissídio coletivo chama-se **sentença normativa**. Se ela não f
 * Características: oralidade; concentração; conciliação; simplicidade; jus postulandi; irrecorribilidade das interlocutórias; CPC subsidiário (art. 769)
 * Competência: relação de trabalho (EC 45); art. 114; SV 22, 23 e 53; Súmulas 736 do STF e 392 do TST; fora: estatutários, INSS, crimes, previdência privada, representante comercial
 * Territorial: local da prestação; viajante; estrangeiro; empregador itinerante; exceção em 5 dias
-* Partes: jus postulandi (Súmula 425); preposto não empregado; gratuidade 40%; honorários 5 a 15% (ADI 5.766); custas 2%
+* Partes: jus postulandi (Súmula 425); preposto não empregado; gratuidade presumida até R$ 5 mil (ADC 80); honorários 5 a 15% (ADI 5.766); custas 2%
 * Reclamação: escrita ou verbal; pedido com valor; notificação (Súmula 16); desistência após contestação
 * Audiência: 2 conciliações; defesa 20 min; razões 10 min; arquivamento e custas; revelia com advogado; perempção (2 = 6 meses); Súmulas 74, 122, 259 e 418
 * Provas: ônus (art. 818; Súmulas 212 e 338); testemunhas 3-6-2; Súmula 357
@@ -1916,7 +1921,7 @@ Há três **modalidades** de lançamento:
 
 ### Extinção
 - O **pagamento** é a forma mais comum de extinção.
-- A **compensação** de créditos tributários com créditos líquidos e certos do contribuinte contra a Fazenda depende de **lei** que a autorize (art. 170). **É vedada a compensação mediante o aproveitamento de tributo, objeto de contestação judicial pelo sujeito passivo, antes do trânsito em julgado da respectiva decisão judicial** (art. 170-A). **O mandado de segurança constitui ação adequada para a declaração do direito à compensação tributária** (**Súmula 213 do STJ**), mas **a compensação de créditos tributários não pode ser deferida em ação cautelar ou por medida liminar** (Súmula 212 do STJ).
+- A **compensação** de créditos tributários com créditos líquidos e certos do contribuinte contra a Fazenda depende de **lei** que a autorize (art. 170). **É vedada a compensação mediante o aproveitamento de tributo, objeto de contestação judicial pelo sujeito passivo, antes do trânsito em julgado da respectiva decisão judicial** (art. 170-A). **O mandado de segurança constitui ação adequada para a declaração do direito à compensação tributária** (**Súmula 213 do STJ**). A **Súmula 212 do STJ**, que proibia a compensação por liminar, foi **cancelada em 2022**, porque o STF julgou inconstitucional essa proibição (ADI 4.296). Continua valendo a espera do art. 170-A.
 - A **dação em pagamento** só extingue o crédito tributário se feita em **bens imóveis**, na forma e condições estabelecidas em lei (art. 156, XI).
 - Desde a **LC 236/2026**, extinguem o crédito também a **sentença arbitral favorável ao sujeito passivo transitada em julgado** e o **cumprimento do acordo de mediação** (art. 156, XII e XIII). A lei especial que autorizar a arbitragem tornará a sentença arbitral **vinculante**, com os mesmos efeitos da decisão judicial (art. 171-A), e a transação, a mediação e a arbitragem **não caracterizam renúncia de receita** para a LRF (art. 171-C).
 
@@ -2082,9 +2087,9 @@ A **Constituição de 1988** (art. 227) e o **Estatuto da Criança e do Adolesce
 ## Educação
 **A criança e o adolescente têm direito à educação, visando ao pleno desenvolvimento de sua pessoa, preparo para o exercício da cidadania e qualificação para o trabalho**, assegurando-se-lhes (art. 53), entre outros: **igualdade de condições** para o acesso e permanência na escola; direito de ser **respeitado por seus educadores**; direito de **contestar critérios avaliativos**, podendo recorrer às instâncias escolares superiores; direito de **organização e participação em entidades estudantis**; **acesso à escola pública e gratuita, próxima de sua residência**, garantindo-se **vagas no mesmo estabelecimento a irmãos** que frequentem a mesma etapa ou ciclo de ensino.
 
-- É dever do Estado assegurar **atendimento em creche e pré-escola às crianças de 0 a 5 anos** de idade (art. 54, IV). O STF fixou que a **educação básica em todas as suas fases** (educação infantil, ensino fundamental e ensino médio) constitui **direito fundamental** de todas as crianças e jovens, e que o dever do Estado de garantir vaga em **creche e pré-escola** pode ser **exigido individualmente** em juízo (Tema 548).
+- É dever do Estado assegurar **educação básica obrigatória e gratuita dos 4 aos 17 anos** (art. 54, I, com a redação da **Lei 15.555/2026**, que alinhou o ECA à Constituição) e **atendimento em creche e pré-escola às crianças de 0 a 5 anos** de idade (art. 54, IV). O STF fixou que a **educação básica em todas as suas fases** (educação infantil, ensino fundamental e ensino médio) constitui **direito fundamental** de todas as crianças e jovens, e que o dever do Estado de garantir vaga em **creche e pré-escola** pode ser **exigido individualmente** em juízo (Tema 548).
 - **Os pais ou responsável têm a obrigação de matricular seus filhos ou pupilos na rede regular de ensino** (art. 55).
-- Os dirigentes de estabelecimentos de ensino fundamental **comunicarão ao Conselho Tutelar** os casos de **maus-tratos** envolvendo seus alunos; de **reiteração de faltas injustificadas e de evasão escolar**, esgotados os recursos escolares; e de **elevados níveis de repetência** (art. 56).
+- Os dirigentes de estabelecimentos de **educação básica** (antes, só os de ensino fundamental) **comunicarão ao Conselho Tutelar** os casos de **maus-tratos** envolvendo seus alunos; de **reiteração de faltas injustificadas e de evasão escolar**, esgotados os recursos escolares; e de **elevados níveis de repetência** (art. 56, com a redação da Lei 15.555/2026).
 
 ## Profissionalização e trabalho
 - **É proibido qualquer trabalho a menores de 16 anos de idade, salvo na condição de aprendiz, a partir de 14 anos** (art. 7º, XXXIII, da Constituição, com a redação da EC 20/1998). O art. 60 do ECA, que fala em 14 anos, foi superado pela Constituição.
