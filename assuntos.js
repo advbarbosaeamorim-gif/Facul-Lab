@@ -1,6 +1,44 @@
 /* Agrupamento dos assuntos das questões em tópicos maiores, para o desempenho por assunto.
    Formato: matéria -> "Tópico: assunto; assunto; ...". Assunto sem grupo aparece com o próprio nome. */
 window.GRUPOS_ASS={
+ied:`Fontes e integração: Fontes do direito; Integração; Princípios
+Vigência, revogação e LINDB: Vigência da lei; Revogação; Obrigatoriedade; Direito intertemporal; Segurança jurídica; LINDB
+Interpretação: Interpretação
+Norma e ordenamento: Norma jurídica; Ordenamento jurídico; Hierarquia; Validade e eficácia; Direito e moral
+Relação jurídica e direito subjetivo: Relação jurídica; Fato jurídico; Direito subjetivo; Conceitos; Pessoa
+Ramos, sistemas e escolas: Ramos do direito; Sistemas jurídicos; Codificação; Escolas`,
+tge:`Estado e seus elementos: Conceitos; Elementos do Estado; Soberania; Origem do Estado
+Evolução do Estado: Estado moderno; Estado liberal; Estado social; Estado de Direito; Estado Democrático de Direito; Constitucionalismo; Gerações de direitos
+Formas de Estado e federalismo: Formas de Estado; Federalismo
+Governo e separação de poderes: Formas de governo; Sistemas de governo; Separação de poderes; Regimes políticos
+Democracia e cidadania: Democracia; Cidadania; Partidos e representação
+Pensadores: Pensadores; Maquiavel; Rousseau; Max Weber; Weber`,
+soc:`Clássicos da sociologia: Clássicos; Durkheim; Weber; Marx; Anomia; Métodos
+Direito e sociedade: Objeto; Direito e sociedade; Funções do direito; Eficácia; Mudança social; Profissões jurídicas
+Pluralismo jurídico: Pluralismo jurídico; Pluralismo
+Acesso à justiça e cidadania: Acesso à justiça; Cidadania
+Controle social e desigualdade: Controle social; Socialização; Estratificação; Desigualdade; Violência
+Teóricos contemporâneos: Luhmann; Habermas; Bourdieu; Foucault`,
+psc:`Modernidade e risco: Modernidade; Bauman; Beck; Giddens; Weber; Pós-modernidade
+Poder e política: Foucault; Arendt; Agamben; Bourdieu
+Teoria crítica e reconhecimento: Escola de Frankfurt; Indústria cultural; Habermas; Honneth; Fraser
+Mídia, consumo e rede: Mídia; Sociedade do espetáculo; Byung-Chul Han; Castells; Globalização
+Raça, gênero e desigualdade: Racismo; Racismo estrutural; Gênero; Interseccionalidade; Desigualdade; Decolonialidade; Boaventura
+Pensamento brasileiro: Pensamento brasileiro`,
+crim:`Conceito, objeto e método: Conceito; Conceitos; Objeto; Modelo integrado; Estatísticas; Cifra dourada
+Escolas Clássica e Positiva: Escolas; Escola Clássica; Beccaria; Escola Positiva; Precursores
+Teorias sociológicas: Teorias; Escola de Chicago; Subculturas; Neutralização; Controle; Escolha racional; Atividades rotineiras
+Etiquetamento e criminologia crítica: Labeling; Criminologia crítica; Seletividade; Criminologia midiática; Feminismo
+Vitimologia: Vitimologia; Violência doméstica
+Prevenção e política criminal: Prevenção; Política criminal; Políticas; Abolicionismo; Minimalismo; Direito penal do inimigo; Justiça restaurativa; Drogas; Juventude
+Prisão e controle social: Controle social; Penologia; Instituições totais; Encarceramento; Reincidência`,
+masc:`Política de solução consensual: Política judiciária; Estrutura; Administração Pública; Contratos públicos
+Negociação e técnicas: Negociação; Técnicas
+Conciliação e mediação no CPC: Conciliação e mediação; Conciliação; Princípios; Confidencialidade; Impedimento; Escolha; Audiência do art. 334
+Lei de Mediação: Mediação; Mediador; Mediação extrajudicial; Mediação judicial; Prescrição; Cláusula de mediação
+Convenção de arbitragem: Arbitragem; Cláusula compromissória; Compromisso arbitral; Arbitragem trabalhista; Arbitragem e consumo
+Árbitro e procedimento arbitral: Árbitro; Instituição; Tutela de urgência; Cooperação
+Sentença arbitral: Sentença arbitral; Sentença estrangeira`,
 etica:`Honorários: Honorários
 Prerrogativas e imunidade: Prerrogativas; Imunidade profissional
 Inscrição e atividade de advocacia: Inscrição; Atividade de advocacia; Estagiário; Advocacia pública; OAB
@@ -73,7 +111,7 @@ Negócio jurídico: Negócio jurídico; Defeitos; Defeitos do negócio jurídico
 Prescrição e decadência: Prescrição; Decadência
 Obrigações: Obrigações; Obrigação alternativa; Obrigação de fazer; Obrigação de não fazer; Solidariedade; Pagamento; Pagamento indevido; Extinção das obrigações; Transmissão; Inadimplemento; Cláusula penal; Enriquecimento sem causa; Extinção
 Responsabilidade civil: Responsabilidade civil; Atos ilícitos
-Contratos em geral: Contratos; Formação; Formação dos contratos; Princípios contratuais; Contrato com pessoa a declarar; Contrato de adesão; Contrato preliminar; Contratos atípicos; Estipulação; Evicção
+Contratos em geral: Contratos; Formação; Formação dos contratos; Princípios contratuais; Contrato com pessoa a declarar; Contrato de adesão; Contrato preliminar; Contratos atípicos; Estipulação; Evicção; Vícios redibitórios
 Contratos em espécie: Compra e venda; Promessa de compra e venda; Troca; Doação; Locação; Empréstimo; Depósito; Mandato; Corretagem; Transporte; Seguro; Fiança; Empreitada; Prestação de serviço; Transação
 Posse: Posse; Composse; Ações possessórias
 Propriedade e usucapião: Propriedade; Usucapião; Acessão; Descoberta; Perda da propriedade; Propriedade móvel; Propriedade resolúvel; Propriedade fiduciária; Alienação fiduciária; Vizinhança; Condomínio; Condomínio edilício; Laje
@@ -106,14 +144,16 @@ Sentença e coisa julgada: Sentença; Coisa julgada; Ação rescisória; Remessa
 Recursos e precedentes: Recursos; Teoria dos recursos; Apelação; Agravo de instrumento; Agravo interno; Embargos de declaração; Embargos de divergência; Recursos especiais; Recursos repetitivos; Técnica de julgamento; Precedentes; Assunção de competência; Reclamação
 Execução e cumprimento de sentença: Execução; Cumprimento de sentença; Liquidação; Penhora; Expropriação; Defesas do executado; Fraude à execução; Execução de alimentos; Obrigação de fazer; Embargos de terceiro; Monitória
 Procedimentos especiais e processo coletivo: Procedimentos especiais; Processo coletivo`,
-penal:`Princípios e aplicação da lei penal: Princípios; Aplicação da lei penal; Lei penal no espaço; Lei penal no tempo; Imunidades
-Fato típico: Teoria do crime; Classificação; Causalidade; Dolo; Culpa; Omissão; Resultado agravador; Iter criminis; Tentativa; Crime impossível; Erro
+penal:`Princípios e aplicação da lei penal: Princípios; Aplicação da lei penal; Lei penal no espaço; Lei penal no tempo
+Fato típico: Teoria do crime; Classificação; Causalidade; Dolo; Culpa; Omissão; Resultado agravador; Iter criminis; Tentativa; Crime impossível; Arrependimento posterior; Erro
 Ilicitude e culpabilidade: Ilicitude; Excludentes de ilicitude; Culpabilidade; Imputabilidade
 Concurso de pessoas e de crimes: Concurso de pessoas; Concurso de crimes
-Penas e execução: Espécies de pena; Penas restritivas; Multa; Dosimetria; Atenuantes; Concurso de circunstâncias; Reincidência; Regimes; Sursis; Livramento condicional; Efeitos da condenação; Reabilitação; Medida de segurança; Execução; Perdão judicial; Indulto
-Prescrição e extinção da punibilidade: Prescrição; Extinção da punibilidade; Imprescritibilidade; Prazos
+Dosimetria da pena: Dosimetria; Princípios da pena; Agravantes; Atenuantes; Concurso de circunstâncias; Ordem de preponderância; Reincidência; Maus antecedentes; Caso Maria; Tráfico privilegiado
+Penas e substituição: Espécies de pena; Penas privativas de liberdade; Regimes; Multa; Penas restritivas; Requisitos da substituição; Prestação pecuniária; Perda de bens e valores; Prestação de serviços; Limitação de fim de semana; Conversão; Sursis
+Execução penal: Execução; Progressão de regime; Exame criminológico; Saída temporária; Falta grave; Livramento condicional; Efeitos da condenação; Reabilitação; Medida de segurança
+Prescrição e extinção da punibilidade: Prescrição; Extinção da punibilidade; Imprescritibilidade; Prazos; Perdão judicial; Indulto
 Crimes contra a pessoa: Crimes contra a vida; Crimes contra a pessoa; Homicídio; Aborto; Lesão corporal; Vida; Periclitação; Honra; Crimes contra a honra; Liberdade individual; Liberdade pessoal; Dignidade sexual
-Crimes contra o patrimônio: Crimes contra o patrimônio; Patrimônio; Furto; Roubo; Extorsão; Estelionato; Apropriação
+Crimes contra o patrimônio: Crimes contra o patrimônio; Patrimônio; Furto; Roubo; Extorsão; Estelionato; Apropriação; Crimes entre familiares
 Crimes contra a Administração e leis especiais: Administração pública; Crimes contra a Administração; Administração da justiça; Fé pública; Paz pública; Drogas; Trânsito; Leis penais especiais; Violência doméstica; Crimes contra o Estado Democrático`,
 pp:`Inquérito e investigação: Inquérito; Juiz das garantias; Acordo de não persecução
 Ação penal: Ação penal; Ação penal privada; Ação civil; Vítima
@@ -144,3 +184,5 @@ Recursos: Recursos; Recurso de revista; Depósito recursal; Interlocutórias; Ag
 Execução: Execução; Execução de ofício; Embargos à execução
 Ações especiais: Ação rescisória; Mandado de segurança; Inquérito; Inquérito de falta grave; Dissídio coletivo; Acordo extrajudicial; Jurisdição voluntária`
 };
+/* Tópicos que foram divididos ou mudaram de nome: nome antigo -> tópicos novos (os treinos já feitos continuam abrindo). */
+window.GRUPOS_ANTIGOS={"Penas e execução":["Dosimetria da pena","Penas e substituição","Execução penal"]};

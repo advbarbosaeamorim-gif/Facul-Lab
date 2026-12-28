@@ -549,17 +549,17 @@ As competências podem ser **materiais** (ou administrativas: fazer, executar, p
 É **material** e **indelegável**. Entre outras, compete à União: manter relações com Estados estrangeiros e participar de organizações internacionais; **declarar a guerra e celebrar a paz**; **emitir moeda**; **manter o serviço postal** e o correio aéreo nacional; explorar os serviços de **telecomunicações**; organizar e manter o Poder Judiciário e o Ministério Público do Distrito Federal e dos Territórios e a Defensoria Pública dos Territórios; organizar e manter a polícia civil, a polícia penal, a polícia militar e o corpo de bombeiros militar do Distrito Federal.
 
 ## Competência privativa da União para legislar (art. 22)
-Compete privativamente à União legislar sobre **direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho** (art. 22, I), e também sobre desapropriação, águas, energia, informática, telecomunicações, trânsito e transporte, jazidas e minas, nacionalidade, cidadania, seguridade social, normas gerais de licitação e contratação, entre outros temas. **Lei complementar** poderá autorizar os Estados a legislar sobre **questões específicas** das matérias relacionadas neste artigo (art. 22, parágrafo único).
+Compete privativamente à União legislar sobre **direito civil, comercial, penal, processual, eleitoral, agrário, marítimo, aeronáutico, espacial e do trabalho** (art. 22, I), e também sobre desapropriação, águas, energia, informática, telecomunicações, trânsito e transporte, jazidas e minas, nacionalidade, cidadania, seguridade social, normas gerais de licitação e contratação, entre outros temas. A **EC 142/2026** acrescentou as **normas gerais da atividade de inteligência** (inciso XXXI). **Lei complementar** poderá autorizar os Estados a legislar sobre **questões específicas** das matérias relacionadas neste artigo (art. 22, parágrafo único).
 
 !! Art. 22, I = **CAPACETE DE PM**: **C**ivil, **A**grário, **P**enal, **A**eronáutico, **C**omercial, **E**leitoral, **T**rabalho, **E**spacial, **P**rocessual, **M**arítimo.
 
 > Exemplo: uma lei estadual que crie uma nova hipótese de crime ou um novo procedimento para as ações judiciais é **inconstitucional**, porque direito penal e processual são de competência privativa da União. O mesmo vale para uma lei estadual que regule o **trânsito** (art. 22, XI): por isso, os Estados não podem criar novas infrações de trânsito.
 
 ## Competência comum (art. 23)
-É **material** e **compartilhada** por todos os entes: União, Estados, DF e Municípios atuam **juntos**. Entre outras: **zelar pela guarda da Constituição**; **cuidar da saúde** e da assistência pública; proteger os documentos e bens de valor histórico; proporcionar os meios de acesso à **cultura e à educação**; **proteger o meio ambiente** e combater a poluição; preservar as florestas, a fauna e a flora; fomentar a produção agropecuária; promover programas de construção de **moradias**; **combater as causas da pobreza**. **Leis complementares** fixarão normas para a **cooperação** entre os entes (art. 23, parágrafo único), como a LC 140/2011, em matéria ambiental.
+É **material** e **compartilhada** por todos os entes: União, Estados, DF e Municípios atuam **juntos**. Entre outras: **zelar pela guarda da Constituição**; **cuidar da saúde** e da assistência pública; proteger os documentos e bens de valor histórico; proporcionar os meios de acesso à **cultura e à educação**; **proteger o meio ambiente** e combater a poluição; preservar as florestas, a fauna e a flora; fomentar a produção agropecuária; promover programas de construção de **moradias**; **combater as causas da pobreza**; e, desde a EC 142/2026, prover os meios para manter a **segurança pública** e criar os conselhos e os planos da área (incisos XIII a XV). **Leis complementares** fixarão normas para a **cooperação** entre os entes (art. 23, parágrafo único), como a LC 140/2011, em matéria ambiental.
 
 ## Competência concorrente (art. 24)
-É **legislativa** e cabe à **União, aos Estados e ao Distrito Federal** (atenção: os Municípios **não** estão no art. 24). Abrange, entre outros temas: **direito tributário, financeiro, penitenciário, econômico e urbanístico** (inciso I); produção e consumo; florestas, caça, pesca, fauna, conservação da natureza, defesa do solo e dos recursos naturais, **proteção do meio ambiente** e controle da poluição; **educação, cultura, ensino**; **previdência social, proteção e defesa da saúde**; procedimentos em matéria processual; proteção e integração social das **pessoas com deficiência**; proteção à **infância e à juventude**.
+É **legislativa** e cabe à **União, aos Estados e ao Distrito Federal** (atenção: os Municípios **não** estão no art. 24). Abrange, entre outros temas: **direito tributário, financeiro, penitenciário, econômico e urbanístico** (inciso I); produção e consumo; florestas, caça, pesca, fauna, conservação da natureza, defesa do solo e dos recursos naturais, **proteção do meio ambiente** e controle da poluição; **educação, cultura, ensino**; **previdência social, proteção e defesa da saúde**; procedimentos em matéria processual; proteção e integração social das **pessoas com deficiência**; proteção à **infância e à juventude**; e, desde a **EC 142/2026**, **segurança pública e defesa social**, com a organização das polícias e das guardas municipais (incisos XVII a XX).
 
 As regras de funcionamento são fundamentais:
 - a **União** estabelece **normas gerais** (§1º);
@@ -892,26 +892,33 @@ Em situações de crise grave, a Constituição permite que o Estado adote **med
 > Atenção: o STF decidiu que as Forças Armadas **não exercem "poder moderador"** entre os Poderes. O emprego para "garantia da lei e da ordem" é **excepcional e subsidiário**, depois de esgotados os meios ordinários de segurança pública, e fica sujeito ao controle dos demais Poderes (ADI 6.457, 2024).
 
 ## Segurança pública (art. 144)
-**A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida para a preservação da ordem pública e da incolumidade das pessoas e do patrimônio**, por meio dos seguintes órgãos (art. 144):
+**A segurança pública, dever do Estado, direito e responsabilidade de todos, é exercida em regime de cooperação federativa, para a preservação da ordem pública, da incolumidade das pessoas e do patrimônio, por meio da atuação integrada e descentralizada** dos seguintes órgãos (art. 144, com a redação da **EC 142/2026**):
 
 |Órgão|Principais atribuições|
-|Polícia Federal|apurar infrações contra bens, serviços e interesses da União e as de repercussão interestadual ou internacional; reprimir o tráfico de drogas, o contrabando e o descaminho; polícia marítima, aeroportuária e de fronteiras; **polícia judiciária da União, com exclusividade** (§1º)|
-|Polícia Rodoviária Federal|patrulhamento ostensivo das **rodovias federais** (§2º)|
-|Polícia Ferroviária Federal|patrulhamento ostensivo das **ferrovias federais** (§3º)|
+|Polícia Federal|apurar infrações contra bens, serviços e interesses da União, inclusive o **meio ambiente**, e as de repercussão interestadual ou internacional, como as de **organizações criminosas e milícias privadas**; reprimir o tráfico de drogas, o contrabando e o descaminho; polícia marítima, aeroportuária e de fronteiras; **polícia judiciária da União, com exclusividade** (§1º)|
+|Polícia Rodoviária Federal|policiamento ostensivo das **rodovias, ferrovias e hidrovias federais** (§2º); também pode proteger bens federais e **ajudar os Estados, a pedido do Governador** (§2º-A)|
 |Polícias Civis|dirigidas por **delegados de carreira**; **polícia judiciária** e apuração das infrações penais, exceto as militares e as da competência da União (§4º)|
 |Polícias Militares e Corpos de Bombeiros Militares|**policiamento ostensivo** e preservação da ordem pública; os bombeiros executam a **defesa civil** (§5º)|
-|Polícias Penais (federal, estaduais e distrital)|**segurança dos estabelecimentos penais**; incluídas pela **EC 104/2019** (§5º-A)|
+|Polícias Penais (federal, estaduais e distrital)|custódia, ordem, disciplina e **segurança dos estabelecimentos penais**; incluídas pela **EC 104/2019** (§5º-A)|
+|Polícias Municipais|**facultativas**, de natureza civil: **policiamento ostensivo e comunitário**; incluídas pela **EC 142/2026** (§8º-A)|
 
-- As polícias militares, os corpos de bombeiros, as polícias civis e as polícias penais estaduais e distrital **subordinam-se aos Governadores** dos Estados, do DF e dos Territórios (§6º). As PMs e os bombeiros são **forças auxiliares e reserva do Exército**.
-- **Guardas municipais** (§8º): os Municípios **poderão** constituí-las para a proteção de seus bens, serviços e instalações. O STF reconheceu que elas **integram o Sistema de Segurança Pública** e que podem exercer o **poder de polícia de trânsito**, inclusive aplicando multas (RE 658.570, Tema 472). Também julgou inconstitucional limitar o **porte de arma** dos guardas pelo número de habitantes do Município (ADC 38 e ADIs 5.538 e 5.948).
+- As polícias militares, os corpos de bombeiros, as polícias civis, as polícias penais e os órgãos do **sistema socioeducativo** estaduais e distritais **subordinam-se aos Governadores** dos Estados, do DF e dos Territórios (§6º). As PMs e os bombeiros são **forças auxiliares e reserva do Exército**.
+- **Guardas municipais** (§8º): os Municípios **poderão** constituí-las para a proteção de seus bens, serviços e instalações. O STF reconheceu que elas **integram o Sistema de Segurança Pública**, podem fazer **policiamento ostensivo e comunitário**, mas não investigar crimes (Tema 656, 2025), e podem exercer o **poder de polícia de trânsito**, inclusive aplicando multas (RE 658.570, Tema 472). Também julgou inconstitucional limitar o **porte de arma** dos guardas pelo número de habitantes do Município (ADC 38 e ADIs 5.538 e 5.948).
+- **Polícias municipais** (§8º-A): o Município pode criar a sua se tiver **receita própria** suficiente para mantê-la, seguir a formação nacional, cumprir a lei das guardas (se já tiver guarda) e passar pela **acreditação periódica do conselho estadual** de segurança. É **proibido** manter dois órgãos municipais com as mesmas atribuições.
+- As guardas e as polícias municipais ficam sujeitas ao **controle externo do Ministério Público** (§8º-B).
+- **SUSP** (art. 144-A): o **Sistema Único de Segurança Pública** entrou na Constituição com a EC 142/2026. Os órgãos trocam informações e provas e podem atuar em **força-tarefa**, com atos válidos em todo o território em que o grupo atua.
 - **Segurança viária** (§10, incluído pela EC 82/2014): compreende a educação, a engenharia e a fiscalização de trânsito, a cargo dos órgãos executivos de trânsito dos Estados, do DF e dos Municípios.
 
 > Atenção: **o exercício do direito de greve, sob qualquer forma, é vedado aos policiais civis e a todos os servidores públicos que atuem diretamente na área de segurança pública** (STF, ARE 654.432, Tema 541). É obrigatória a participação do Poder Público em mediação instaurada pelos órgãos classistas dessas carreiras.
 
-!! Segurança pública: "**F-R-F-C-M-P**": Polícia **F**ederal, **R**odoviária federal, **F**erroviária federal, **C**ivis, **M**ilitares (e bombeiros) e **P**enais (EC 104/2019). Guardas municipais: **facultativas**, protegem bens, serviços e instalações e podem multar no trânsito.
+> Atenção: a **polícia ferroviária federal** saiu da Constituição com a **EC 142/2026**. Questões antigas que a incluem na lista do art. 144 estão desatualizadas.
+
+!! Segurança pública: "**F-R-C-M-P-M**": Polícia **F**ederal, **R**odoviária federal, **C**ivis, **M**ilitares (e bombeiros), **P**enais (EC 104/2019) e **M**unicipais (EC 142/2026). Guardas e polícias municipais são **facultativas**; as guardas protegem bens, serviços e instalações e podem multar no trânsito.
 
 ?? Cabe habeas corpus contra punição disciplinar militar? | Em regra, não (art. 142, §2º). O STF o admite apenas para controlar a legalidade da punição, não o seu mérito.
 ?? Policiais civis podem fazer greve? | Não. O STF vedou a greve aos policiais civis e a todos os servidores que atuam diretamente na segurança pública (Tema 541).
+?? Que polícia cuida das ferrovias federais? | A Polícia Rodoviária Federal. A EC 142/2026 retirou a polícia ferroviária federal do art. 144 e passou à PRF as rodovias, as ferrovias e as hidrovias federais (§2º).
+?? O Município pode ter polícia própria? | Sim, desde a EC 142/2026. A polícia municipal é facultativa, tem natureza civil e exige receita própria e acreditação do conselho estadual (art. 144, §8º-A).
 ?? Quem faz a segurança dos estabelecimentos penais? | As polícias penais, incluídas no art. 144 pela EC 104/2019 (§5º-A).
 ?? As Forças Armadas podem atuar como "poder moderador"? | Não. O STF afastou essa leitura do art. 142 (ADI 6.457, 2024).
 
@@ -1158,7 +1165,7 @@ Cabe aos **Estados** a instituição de **representação de inconstitucionalida
 * Executivo: linha C-S-S; vacância (90 dias direta; 30 dias indireta); decreto autônomo; impeachment (2/3 Câmara, 2/3 Senado); imunidades do Presidente
 * Judiciário: STF 11; garantias VIR; vedações e quarentena; quinto constitucional; CNJ; repercussão geral e súmula vinculante 2/3
 * Funções essenciais: MP (U-I-I; PGR); AGU; advocacia; Defensoria; estado de defesa x sítio
-* Forças Armadas e segurança: sem HC na punição disciplinar (mérito); militar sem greve e sem partido; sem poder moderador (ADI 6.457); polícias F-R-F-C-M-P; polícias penais (EC 104); guardas municipais; greve vedada (Tema 541)
+* Forças Armadas e segurança: sem HC na punição disciplinar (mérito); militar sem greve e sem partido; sem poder moderador (ADI 6.457); polícias F-R-C-M-P-M (EC 142/2026); PRF também nas ferrovias; guardas e polícias municipais facultativas; greve vedada (Tema 541)
 * Ordem econômica: trabalho e livre iniciativa; princípios do art. 170; SV 49; Estado empresário (173) x regulador (174); monopólio do petróleo e nuclear (177); política urbana (P-I-D; plano diretor 20 mil; usucapião 250 m²); reforma agrária (TDA 20 anos; 185; 186; usucapião 50 ha); art. 243
 * Ordem social: saúde (SUS; solidariedade, Tema 793); educação (4 a 17; SV 12; 18% e 25%; Tema 822); desporto (60 dias); comunicação (sem censura; 70%; rádio 10 e TV 15); família (EC 66; Tema 1.053; homoafetiva); 65+ transporte; índios (Tema 1.031)
 * Controle: formal x material; preventivo x repressivo; difuso x concentrado; reserva de plenário (SV 10); ADI, ADC, ADO, ADPF; art. 103 (universais x especiais); controle estadual`,
@@ -1789,7 +1796,7 @@ A **remição** permite ao condenado que cumpre a pena em regime **fechado ou se
 - **1 dia de pena a cada 12 horas de frequência escolar** (atividade de ensino fundamental, médio, profissionalizante, superior ou de requalificação profissional), divididas, no mínimo, em **3 dias**;
 - **1 dia de pena a cada 3 dias de trabalho**.
 
-O tempo a remir em função das horas de estudo será **acrescido de 1/3** no caso de **conclusão** do ensino fundamental, médio ou superior durante o cumprimento da pena (art. 126, §5º, da LEP). A jurisprudência e o CNJ também admitem a remição pela **leitura** de livros e pela aprovação no ENEM. Em caso de **falta grave**, o juiz poderá revogar **até 1/3** do tempo remido (art. 127 da LEP).
+O tempo a remir em função das horas de estudo será **acrescido de 1/3** no caso de **conclusão** do ensino fundamental, médio ou superior durante o cumprimento da pena (art. 126, §5º, da LEP). A jurisprudência e o CNJ também admitem a remição pela **leitura** de livros e pela aprovação no **Enem** ou no **Encceja** (STJ, Tema 1.357). Em caso de **falta grave**, o juiz poderá revogar **até 1/3** do tempo remido (art. 127 da LEP).
 
 !! Remição = "**3 dias de trabalho = 1 dia**; **12 horas de estudo = 1 dia**".
 

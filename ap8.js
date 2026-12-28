@@ -1053,7 +1053,7 @@ Na **ação de despejo**, o valor da causa corresponde a **12 meses de aluguel**
 !! Tutela de **urgência** = **probabilidade** + **perigo**; antecipada **não** se irreversível; estabiliza sem recurso (revisão em **2 anos**); aditar em **15** dias; cautelar: pedido principal em **30**. Tutela de **evidência** = **sem perigo**; liminar só nos incisos **II e III**.
 
 ## Gratuidade da justiça
-**A pessoa natural ou jurídica, brasileira ou estrangeira, com insuficiência de recursos para pagar as custas, as despesas processuais e os honorários advocatícios tem direito à gratuidade da justiça** (art. 98). O pedido pode ser feito na petição inicial, na contestação, na petição para ingresso de terceiro ou em recurso (art. 99). **Presume-se verdadeira a alegação de insuficiência deduzida exclusivamente por pessoa natural** (art. 99, §3º); a **pessoa jurídica** precisa **comprovar** a insuficiência (Súmula 481 do STJ). **A assistência do requerente por advogado particular não impede a concessão de gratuidade da justiça** (art. 99, §4º).
+**A pessoa natural ou jurídica, brasileira ou estrangeira, com insuficiência de recursos para pagar as custas, as despesas processuais e os honorários advocatícios tem direito à gratuidade da justiça** (art. 98). O pedido pode ser feito na petição inicial, na contestação, na petição para ingresso de terceiro ou em recurso (art. 99). **Presume-se verdadeira a alegação de insuficiência deduzida exclusivamente por pessoa natural** (art. 99, §3º); a **pessoa jurídica** precisa **comprovar** a insuficiência (Súmula 481 do STJ). Nas ações ajuizadas a partir de **16/9/2026**, a presunção só vale para quem recebe **até R$ 5 mil por mês** ou é atendido pela Defensoria Pública; quem ganha mais precisa **comprovar** que não pode pagar (STF, **ADC 80**). Na peça, informe a renda do cliente e junte o comprovante. **A assistência do requerente por advogado particular não impede a concessão de gratuidade da justiça** (art. 99, §4º).
 
 ## Honorários de sucumbência
 **A sentença condenará o vencido a pagar honorários ao advogado do vencedor** (art. 85). Serão fixados **entre o mínimo de 10% e o máximo de 20% sobre o valor da condenação, do proveito econômico obtido ou, não sendo possível mensurá-lo, sobre o valor atualizado da causa** (art. 85, §2º). A fixação por **equidade** só é admitida quando o proveito econômico for **inestimável ou irrisório** ou o valor da causa for **muito baixo** (art. 85, §8º); segundo o STJ, é **vedada** a equidade quando os valores forem **elevados** (Tema 1.076).
@@ -1066,7 +1066,7 @@ Na **ação de despejo**, o valor da causa corresponde a **12 meses de aluguel**
 ?? Qual é o valor da causa na ação de indenização por dano moral? | O valor pretendido (art. 292, V).
 ?? Quais são os requisitos da tutela de urgência? | Probabilidade do direito e perigo de dano ou risco ao resultado útil do processo (art. 300).
 ?? A tutela de evidência exige perigo de dano? | Não (art. 311).
-?? A pessoa jurídica tem a insuficiência de recursos presumida? | Não. Deve comprovar (Súmula 481 do STJ); a presunção é só para a pessoa natural (art. 99, §3º).
+?? A pessoa jurídica tem a insuficiência de recursos presumida? | Não. Deve comprovar (Súmula 481 do STJ); a presunção é só para a pessoa natural (art. 99, §3º) e, desde a ADC 80, para quem recebe até R$ 5 mil por mês.
 
 # As ações mais cobradas
 ## Quadro geral
@@ -1330,7 +1330,7 @@ Antes de entregar qualquer peça, confira:
 * Endereçamento: Justiça Federal (União, autarquia, empresa pública) x Estadual (Súmula 508); foro do réu, do imóvel, do alimentando, do consumidor; divórcio
 * Inicial: art. 319 (E-Q-A-F-D-T-P-O-P-V); documentos; emenda em 15 dias; pedidos certos e determinados; implícitos; cumulação; congruência; Lei 14.905/2024 (IPCA e Selic)
 * Valor da causa: cobrança; ato jurídico; alimentos 12 prestações; dano moral pelo valor pretendido; soma; alternativos; subsidiário; despejo 12 aluguéis
-* Tutelas: urgência (probabilidade e perigo; irreversibilidade; estabilização; 15 e 30 dias); evidência (art. 311; liminar em II e III); gratuidade (Súmula 481); honorários 10-20% (Tema 1.076)
+* Tutelas: urgência (probabilidade e perigo; irreversibilidade; estabilização; 15 e 30 dias); evidência (art. 311; liminar em II e III); gratuidade (Súmula 481; ADC 80); honorários 10-20% (Tema 1.076)
 * Ações: indenização (arts. 186, 402 e 927 do CC; Súmulas 37, 54, 362 e 385); despejo (liminar; purgação em 15 dias); renovatória (5 e 3 anos; 1 ano a 6 meses); alimentos; paternidade (Súmulas 301 e 277); divórcio; usucapião (quadro); possessórias; monitória (Súmulas 299 e 503); consignação; embargos de terceiro (Súmula 84); MS (120 dias; sem honorários)
 * Contestação: prazo do art. 335; eventualidade; preliminares (incompetência relativa e arbitragem não de ofício); ilegitimidade com indicação; prejudiciais; impugnação específica (negativa geral); reconvenção; revelia e exceções; P-P-M
 * Recursos: apelação (duas peças; sem admissibilidade no 1º grau; efeito suspensivo e exceções; causa madura; preparo em dobro); agravo (rol; Tema 988; direto no tribunal; efeito ativo); ED (5 dias; interrompem; multa; prequestionamento ficto); REsp (relevância) e RE (repercussão geral)

@@ -176,7 +176,9 @@ function sim(key){
   if(p[0]==="per"){const i=+p[1],k=+p[2],qids=(blocosPer(i)[k]||[]).slice();
     return {key,tipo:"fac",titulo:"Simulado "+String(k+1).padStart(2,"0"),sub:`${i+1}º período · todas as disciplinas`,qids,limite:0,rampa:true,nivel:nivelDe(key)}}
   if(p[0]==="ptodas"){const i=+p[1];return {key,tipo:"fac",titulo:"Todas as questões",sub:`${i+1}º período · todas as disciplinas`,qids:idsPer(i).slice(),limite:0}}
-  if(p[0]==="ass"){const sc=p[1],a=decodeURIComponent(p[2]||"");const qids=idsEscopo(sc).filter(id=>QMAP[id]&&grupoDe(QMAP[id])===a);
+  /* tópico que mudou de nome no assuntos.js: a chave antiga ainda abre, pelo nome do assunto ou pelos tópicos novos */
+  if(p[0]==="ass"){const sc=p[1],a=decodeURIComponent(p[2]||""),novos=(window.GRUPOS_ANTIGOS||{})[a]||[];const de=f=>idsEscopo(sc).filter(id=>QMAP[id]&&f(QMAP[id]));
+    let qids=de(q=>grupoDe(q)===a);if(!qids.length)qids=de(q=>q.a===a||novos.includes(grupoDe(q)));
     return {key,tipo:"ass",titulo:"Treino: "+a,sub:nomeCurto(nomeEscopo(sc)),qids,limite:0}}
   /* revisão de questões: "errhoje" é a cota de hoje; "errhoje:10" são só 10 (da cota ou, com a cota feita, da fila) */
   if(p[0]==="errhoje"){if(p[1]){const h=errosHoje(),l=(h.length?h:errosHojeTodos()).slice(0,+p[1]||10);return {key,tipo:"err",titulo:"Revisão rápida",sub:`${l.length} ${l.length===1?"questão":"questões"} da revisão espaçada`,qids:l,limite:0}}

@@ -234,7 +234,9 @@ Os artigos deste tópico são da **Lei 9.605/1998**.
 !! Penal ambiental: **PJ** responde **sem dupla imputação**; desconsideração pela **teoria menor**; proibição de contratar até **10 anos**; **liquidação forçada** da empresa criada para o crime; **transação** só com **composição prévia do dano**.
 
 ### Alguns crimes
-- **Maus-tratos:** praticar ato de abuso, maus-tratos, ferir ou mutilar animais silvestres, domésticos ou domesticados, nativos ou exóticos (art. 32). Quando se tratar de **cão ou gato**, a pena é de **reclusão de 2 a 5 anos, multa e proibição da guarda** (art. 32, §1º-A, incluído pela Lei 14.064/2020, a "Lei Sansão"). Incorre nas mesmas penas do caput quem realiza ou permite **tatuagem ou colocação de piercing em cães e gatos** com fins estéticos (§1º-B, Lei 15.150/2025) e quem provoca **desastre ambiental** que prejudique a vida, a integridade ou o bem-estar de animais silvestres ou domésticos (§1º-C, Lei 15.355/2026).
+- **Caça:** matar, perseguir, caçar, apanhar ou utilizar animais da **fauna silvestre** sem licença (art. 29). A **Lei 15.587/2026** aumentou a pena para **reclusão de 2 a 5 anos e multa** (antes, detenção de 6 meses a 1 ano).
+- **Tráfico de animais silvestres** (art. 29-A, criado pela Lei 15.587/2026): vender, comprar, transportar, guardar ou ter em cativeiro animais silvestres ou exóticos, ovos, larvas ou produtos deles, sem autorização. A pena é de **reclusão de 2 a 5 anos e multa** e sobe para **3 a 8 anos** em casos como espécie ameaçada de extinção, fim de lucro, transporte entre Estados ou morte do animal (§2º).
+- **Maus-tratos:** praticar ato de abuso, maus-tratos, ferir ou mutilar animais silvestres, domésticos ou domesticados, nativos ou exóticos (art. 32). Quando se tratar de **cão ou gato**, a pena é de **reclusão de 2 a 5 anos, multa e proibição da guarda** (art. 32, §1º-A, incluído pela Lei 14.064/2020, a "Lei Sansão"). A Lei 15.587/2026 levou a mesma faixa de **2 a 5 anos** aos animais **silvestres** (§1º-D) e aos **equídeos**, como cavalos e jumentos (§1º-E). Incorre nas mesmas penas do caput quem realiza ou permite **tatuagem ou colocação de piercing em cães e gatos** com fins estéticos (§1º-B, Lei 15.150/2025) e quem provoca **desastre ambiental** que prejudique a vida, a integridade ou o bem-estar de animais silvestres ou domésticos (§1º-C, Lei 15.355/2026).
 - **Corte de árvore em logradouro público:** o crime do art. 49 não se configura quando a poda ou o corte é feito por **risco de acidente**, depois de pedido ao órgão ambiental que ficou **45 dias sem resposta fundamentada** (autorização tácita, art. 49, §2º, Lei 15.299/2025).
 - **Abate de animal:** **não é crime o abate de animal** quando realizado (art. 37): **em estado de necessidade, para saciar a fome do agente ou de sua família**; para **proteger lavouras, pomares e rebanhos** da ação predatória ou destruidora de animais, desde que legal e expressamente autorizado pela autoridade competente; por ser **nocivo** o animal, desde que assim caracterizado pelo órgão competente.
 - **Poluição:** causar poluição de qualquer natureza em níveis tais que resultem ou possam resultar em danos à saúde humana, ou que provoquem a mortandade de animais ou a destruição significativa da flora (art. 54).
@@ -247,6 +249,7 @@ Os artigos deste tópico são da **Lei 9.605/1998**.
 ?? Quem compra uma área já degradada responde pela recuperação? | Sim. A obrigação é propter rem (Súmula 623 do STJ).
 ?? O comprador do imóvel deve pagar a multa ambiental aplicada ao antigo dono? | Não. A responsabilidade administrativa é subjetiva e a multa é pessoal (STJ, EREsp 1.318.051).
 ?? A pessoa jurídica pode ser condenada por crime ambiental mesmo que os diretores sejam absolvidos? | Sim. Não é necessária a dupla imputação (STF, RE 548.181).
+?? O juiz ainda pode perdoar quem cria em casa um animal silvestre não ameaçado de extinção? | Não há mais essa previsão. A Lei 15.587/2026 revogou o perdão judicial da guarda doméstica (antigo art. 29, §2º, da Lei 9.605/1998).
 ?? Cabe transação penal em crime ambiental de menor potencial ofensivo sem reparar o dano? | Não, salvo comprovada impossibilidade; exige-se a prévia composição do dano (art. 27 da Lei 9.605/1998).
 
 # Código Florestal (Lei 12.651/2012)
@@ -645,7 +648,7 @@ A despesa total com pessoal, em cada período de apuração (12 meses), não pod
 
 ## Outras regras importantes
 - **Despesa obrigatória de caráter continuado:** a despesa corrente derivada de lei, medida provisória ou ato administrativo normativo que fixem para o ente a obrigação legal de sua execução por um período **superior a 2 exercícios** (art. 17). Sua criação deve vir acompanhada de estimativa de impacto e de demonstração da origem dos recursos, com **medidas de compensação** (aumento de receita ou redução de despesa).
-- **Renúncia de receita:** a concessão ou ampliação de incentivo ou benefício de natureza tributária da qual decorra renúncia de receita deverá estar acompanhada de **estimativa do impacto orçamentário-financeiro** no exercício em que deva iniciar sua vigência e nos 2 seguintes, atender ao disposto na LDO e atender a pelo menos uma das condições: demonstração de que a renúncia foi considerada na estimativa de receita da LOA e de que não afetará as metas fiscais; ou estar acompanhada de **medidas de compensação**, por meio do aumento de receita (art. 14).
+- **Renúncia de receita:** a concessão ou ampliação de incentivo ou benefício de natureza tributária da qual decorra renúncia de receita deverá estar acompanhada de **estimativa do impacto orçamentário-financeiro** no exercício em que deva iniciar sua vigência e nos 2 seguintes, atender ao disposto na LDO e atender a pelo menos uma das condições: demonstração de que a renúncia foi considerada na estimativa de receita da LOA e de que não afetará as metas fiscais; ou estar acompanhada de **medidas de compensação**, por meio do aumento de receita (art. 14). A **EC 143/2026** levou a exigência para a Constituição: a lei que criar renúncia de receita ou despesa obrigatória continuada precisa de **estimativa de impacto** e de **compensação**, com poucas exceções, sob pena de **nulidade** (art. 164-B).
 - **Limitação de empenho:** se, ao final de um bimestre, a receita não comportar o cumprimento das metas fiscais, os Poderes e o MP promoverão, por ato próprio, **limitação de empenho e movimentação financeira** (art. 9º). O STF declarou **inconstitucional** a regra que permitia ao **Executivo** limitar **unilateralmente** os valores dos demais Poderes e do MP, se estes não o fizessem (art. 9º, §3º; ADI 2.238).
 - **Último ano de mandato:** **é vedado ao titular de Poder ou órgão, nos últimos 2 quadrimestres do seu mandato, contrair obrigação de despesa que não possa ser cumprida integralmente dentro dele, ou que tenha parcelas a serem pagas no exercício seguinte sem que haja suficiente disponibilidade de caixa para este efeito** (art. 42). É crime (art. 359-C do Código Penal).
 - **Transferência voluntária:** é a entrega de recursos correntes ou de capital a outro ente da Federação, a título de **cooperação, auxílio ou assistência financeira**, que **não decorra de determinação constitucional, legal ou os destinados ao Sistema Único de Saúde** (art. 25). As sanções de suspensão de transferências voluntárias **não se aplicam** às ações de **educação, saúde e assistência social** (§3º).
@@ -710,6 +713,12 @@ As obrigações definidas em lei como de **pequeno valor** **não se submetem** 
 
 ## Atualização e reformas recentes
 O regime de precatórios foi alterado várias vezes, especialmente pelas **EC 113 e 114/2021** e pela **EC 136/2025**. Desde agosto de 2025, a atualização dos precatórios é feita pelo **IPCA**, acrescido de juros, limitada à **Selic**. A EC 136/2025 também retirou os precatórios federais do limite de despesas primárias a partir de 2026 e estabeleceu limites de pagamento anual para Estados e Municípios conforme o tamanho de seu estoque de precatórios em relação à receita corrente líquida.
+
+A **EC 143/2026** criou novas etapas antes do pagamento:
+- **Incidente de conformidade:** julgado por um colegiado do **CNJ**. Enquanto ele não termina, o precatório não é apresentado ou fica com o pagamento **suspenso** (art. 100, §§5º-A a 5º-C).
+- **Câmara de conciliação:** recebe os precatórios federais de **elevado valor**. O credor pode aceitar um acordo com desconto até **30 de junho** (§§5º-D e 5º-E).
+- **Compensação:** quando o credor é Estado, DF ou Município com dívida vencida, os valores são compensados antes (§5º-F).
+- **Concessões e PPPs:** o que o Poder Público deve nesses contratos é pago na forma e no prazo do contrato, **fora** do regime de precatórios (art. 175-A).
 
 - O **Presidente do Tribunal** que, por ato comissivo ou omissivo, retardar ou tentar frustrar a liquidação regular de precatórios incorrerá em **crime de responsabilidade** (art. 100, §7º). Em caso de **preterimento do direito de precedência** (alguém furou a fila) ou de não alocação orçamentária do valor necessário, o Presidente do Tribunal pode autorizar o **sequestro** da quantia respectiva (art. 100, §6º).
 
@@ -1036,14 +1045,15 @@ A **EC 140/2026** criou regra diferenciada para esses agentes: a idade mínima d
 ## Aposentadoria especial
 A aposentadoria especial é devida ao segurado que trabalha **exposto a agentes nocivos** químicos, físicos e biológicos prejudiciais à saúde (como ruído excessivo, calor, produtos químicos, agentes biológicos em hospitais).
 - **É vedada a caracterização por categoria profissional ou ocupação** (art. 201, §1º, II, da Constituição): não basta ser médico ou vigilante; é preciso provar a **exposição efetiva** aos agentes nocivos, por meio de formulário (o **PPP**, Perfil Profissiográfico Previdenciário) e laudo técnico.
-- Após a EC 103/2019, a aposentadoria especial passou a exigir **idade mínima** combinada com o tempo de exposição: **55 anos** (15 anos de exposição), **58 anos** (20 anos) ou **60 anos** (25 anos), conforme o grau de nocividade (art. 19, §1º, I, da EC 103/2019).
-- A EC 103/2019 **vedou a conversão de tempo especial em tempo comum** para o período trabalhado após a sua entrada em vigor.
+- **Tempo de exposição:** **15, 20 ou 25 anos**, conforme o grau de nocividade.
+- **Idade mínima:** a EC 103/2019 passou a exigir também 55, 58 ou 60 anos de idade (art. 19, §1º, I), mas o STF declarou essa exigência **inconstitucional** em junho de 2026 (**ADI 6.309**). O motivo é que ela obrigava o trabalhador a ficar mais tempo exposto ao risco só para completar a idade. No fim de 2026, ainda faltava julgar os embargos de declaração, que podem ajustar os efeitos da decisão.
+- **Conversão:** a EC 103/2019 **proibiu converter tempo especial em tempo comum** para o período trabalhado depois dela, e o STF manteve essa proibição (ADI 6.309).
 
 Teses do STF:
 - **O direito à aposentadoria especial pressupõe a efetiva exposição do trabalhador a agente nocivo à sua saúde, de modo que, se o EPI for realmente capaz de neutralizar a nocividade, não haverá respaldo constitucional à aposentadoria especial. Na hipótese de exposição do trabalhador a ruído acima dos limites legais de tolerância, a declaração do empregador, no âmbito do PPP, no sentido da eficácia do EPI, não descaracteriza o tempo de serviço especial** (Tema 555). O protetor auricular não elimina todos os danos do ruído ao organismo.
 - **É constitucional a vedação de continuidade da percepção de aposentadoria especial se o beneficiário permanece laborando em atividade especial ou a ela retorna** (Tema 709). Quem se aposenta por ter trabalhado exposto a agentes nocivos não pode continuar exposto.
 
-!! Especial: **sem** enquadramento por **categoria**; prova da **exposição** (PPP); **EPI eficaz** afasta, **menos no ruído** (Tema 555); aposentado **não pode continuar** na atividade especial (Tema 709).
+!! Especial: **sem** enquadramento por **categoria**; **sem idade mínima** (ADI 6.309); prova da **exposição** (PPP); **EPI eficaz** afasta, **menos no ruído** (Tema 555); aposentado **não pode continuar** na atividade especial (Tema 709).
 
 ## Aposentadoria por incapacidade permanente
 A antiga "aposentadoria por invalidez" é devida ao segurado que, estando ou não em gozo de auxílio por incapacidade temporária, for considerado **incapaz e insuscetível de reabilitação** para o exercício de atividade que lhe garanta a subsistência (art. 42). Ela é **mantida enquanto permanecer essa condição**: o segurado pode ser convocado para **perícias periódicas**.
@@ -1054,6 +1064,7 @@ A antiga "aposentadoria por invalidez" é devida ao segurado que, estando ou nã
 ?? Como se calcula a aposentadoria após a EC 103/2019? | 60% da média de todos os salários de contribuição, mais 2% por ano que exceder 20 anos (homem) ou 15 anos (mulher) de contribuição.
 ?? O professor universitário tem direito à redução de 5 anos na idade? | Não. A redução é só para o magistério na educação infantil e nos ensinos fundamental e médio (art. 201, §8º, da Constituição).
 ?? O uso de protetor auricular eficaz afasta o direito à aposentadoria especial por ruído? | Não (STF, Tema 555).
+?? A aposentadoria especial exige idade mínima? | Não. O STF declarou inconstitucional a idade mínima da EC 103/2019 (ADI 6.309, junho de 2026). Continua a exigência de 15, 20 ou 25 anos de exposição.
 ?? O acréscimo de 25% da grande invalidez se aplica à aposentadoria por idade? | Não. Só à aposentadoria por incapacidade permanente (art. 45; STF, Tema 1.095).
 
 # Benefícios por incapacidade e acidente
@@ -1172,6 +1183,15 @@ Para os **filhos**, a pensão dura até completarem **21 anos**, salvo se invál
 - **Prévio requerimento administrativo:** **a concessão de benefícios previdenciários depende de requerimento do interessado, não se caracterizando ameaça ou lesão a direito antes de sua apreciação e indeferimento pelo INSS, ou se excedido o prazo legal para sua análise**. É dispensável o prévio requerimento quando o entendimento da Administração for **notória e reiteradamente contrário** à postulação do segurado (Tema 350). O requerimento **não** precisa ser **esgotado** (não é preciso recorrer administrativamente).
 - **Desaposentação:** **no âmbito do RGPS, somente lei pode criar benefícios e vantagens previdenciárias, não havendo, por ora, previsão legal do direito à desaposentação** (Tema 503). O aposentado que continua trabalhando e contribuindo não pode renunciar à aposentadoria para obter outra mais vantajosa.
 
+## O benefício pedido na Justiça (EC 143/2026)
+A EC 143/2026 levou para a Constituição regras sobre as ações de benefícios **previdenciários e assistenciais** (art. 195, §§21 a 24):
+- **Data de início:** o pagamento conta da data do **requerimento administrativo** (§21).
+- **Perícia judicial:** usa os **mesmos instrumentos e critérios** da perícia administrativa (§22).
+- **Laudo do INSS:** o juiz pode afastá-lo, mas precisa explicar as **razões técnicas ou científicas** da divergência (§23).
+- **Documento novo:** se for decisivo e o INSS ainda não o analisou, o processo é **suspenso** para reanálise administrativa em até **60 dias** (§24).
+
+> Exemplo: Dora pede auxílio por incapacidade temporária e o INSS nega. No processo, ela junta um exame que nunca mostrou ao INSS e que muda o caso. O juiz suspende o processo e devolve o pedido ao INSS, que tem até 60 dias para reanalisar.
+
 ## Competência
 - As ações contra o **INSS** (autarquia federal) são da competência da **Justiça Federal** (art. 109, I, da Constituição). Nas causas de até **60 salários mínimos**, a competência é dos **Juizados Especiais Federais** (Lei 10.259/2001), onde estiverem instalados.
 - **Competência delegada:** a lei poderá autorizar que as causas em que forem parte instituição de previdência social e segurado sejam processadas e julgadas na **Justiça Estadual** quando a comarca do domicílio do segurado **não for sede de vara federal** (art. 109, §3º, da Constituição). A Lei 13.876/2019 limitou essa delegação às comarcas localizadas a **mais de 70 km** de Município sede de vara federal (art. 15, III, da Lei 5.010/1966). Nesse caso, o recurso cabível será sempre para o **Tribunal Regional Federal** (art. 109, §4º, da Constituição).
@@ -1182,6 +1202,7 @@ Para os **filhos**, a pensão dura até completarem **21 anos**, salvo se invál
 
 ?? O prazo decadencial de 10 anos se aplica ao segurado que teve o benefício negado? | Não. O STF declarou inconstitucional a decadência para o ato de indeferimento (ADI 6.096).
 ?? É preciso pedir o benefício no INSS antes de ir à Justiça? | Em regra, sim, salvo quando o entendimento do INSS for notória e reiteradamente contrário (STF, Tema 350).
+?? O que acontece se o segurado levar à Justiça um documento decisivo que o INSS não analisou? | O processo é suspenso para reanálise administrativa em até 60 dias (art. 195, §24, da Constituição, incluído pela EC 143/2026).
 ?? A desaposentação é permitida? | Não, por falta de previsão legal (STF, Tema 503).
 ?? Qual Justiça julga a ação do segurado contra o INSS por auxílio-acidente decorrente de acidente do trabalho? | A Justiça Estadual (Súmula 15 do STJ; Súmula 501 do STF).
 ?? Quando a ação previdenciária pode tramitar na Justiça Estadual por delegação? | Quando a comarca do domicílio do segurado não for sede de vara federal e estiver a mais de 70 km de Município sede (art. 109, §3º, da Constituição; Lei 5.010/1966).
@@ -1217,7 +1238,7 @@ O **regime próprio de previdência social dos servidores titulares de cargos ef
 * Segurados: EDCAE; segurado especial (comercialização; rural 60/55); facultativo (vedado ao servidor; dona de casa de baixa renda)
 * Dependentes: C-F / P / I; presunção na 1ª classe; exclusão das classes seguintes; enteado, tutelado e menor sob guarda; prova material de 24 meses; Súmula 336
 * Qualidade e carência: período de graça 12+12+12, facultativo 6; carência 12-24-180; sem carência (morte, família, acidente, doenças graves); ADI 2.110; metade após perda
-* Aposentadorias: EC 103/2019; 65/62; cálculo 60% + 2%; revisão da vida toda rejeitada; professor (60/57; ADI 3.772); especial (PPP; Temas 555 e 709); incapacidade permanente (100% acidentária; 25% só nela, Tema 1.095)
+* Aposentadorias: EC 103/2019; 65/62; cálculo 60% + 2%; revisão da vida toda rejeitada; professor (60/57; ADI 3.772); especial (PPP; Temas 555 e 709; sem idade mínima, ADI 6.309); incapacidade permanente (100% acidentária; 25% só nela, Tema 1.095)
 * Incapacidade e acidente: 15 dias pela empresa; 91%; doença preexistente; alta programada; acidente de trajeto; CAT; estabilidade de 12 meses; auxílio-acidente (indenização, 50%, sem carência, não acumula)
 * Família: salário-maternidade (120 dias; adoção; ADI 6.327); salário-família (até 14 anos); pensão (termo inicial 90/180 dias; homicídio; 50+10; duração 4 meses ou por idade; acidente); auxílio-reclusão (fechado; baixa renda; 24; 1 SM); acumulações
 * Processo: decadência 10 (não no indeferimento, ADI 6.096); prescrição 5; Temas 350 e 503; competência (JEF 60 SM; delegada a 70 km, recurso ao TRF; acidentária na Estadual; Súmula 689)
@@ -1351,16 +1372,18 @@ Além do art. 14, §6º, a LC 64/1990 exige que diversos ocupantes de cargos e f
 1. **cancelamento da naturalização** por sentença transitada em julgado (perda);
 2. **incapacidade civil absoluta** (suspensão);
 3. **condenação criminal transitada em julgado, enquanto durarem seus efeitos** (suspensão);
-4. **recusa de cumprir obrigação a todos imposta ou prestação alternativa** (a chamada escusa de consciência, art. 5º, VIII);
-5. **improbidade administrativa**, nos termos do art. 37, §4º (suspensão).
+4. **prisão provisória, durante o período de recolhimento** (suspensão; inciso III-A, incluído pela **EC 142/2026**);
+5. **recusa de cumprir obrigação a todos imposta ou prestação alternativa** (a chamada escusa de consciência, art. 5º, VIII);
+6. **improbidade administrativa**, nos termos do art. 37, §4º (suspensão).
 
 - **Cassação** (retirada arbitrária dos direitos políticos, comum em regimes autoritários) é **proibida**. A **perda** é definitiva; a **suspensão** é temporária.
 - A suspensão por **condenação criminal** é **automática**, decorre da própria Constituição e se aplica a **qualquer pena**, inclusive às **restritivas de direitos** e à condenação por **contravenção** (STF, Tema 370).
 - **A suspensão de direitos políticos decorrente de condenação criminal transitada em julgado cessa com o cumprimento ou a extinção da pena, independendo de reabilitação ou de prova de reparação dos danos** (Súmula 9 do TSE). Atenção: cessar a suspensão **não** significa que a pessoa voltou a ser elegível, porque ela pode continuar **inelegível** pela Lei da Ficha Limpa.
 
-!! Direitos políticos: **cassação nunca**; **perda** = naturalização cancelada; **suspensão** = incapacidade absoluta, condenação criminal, improbidade. A condenação criminal suspende **qualquer que seja a pena** e só enquanto durarem seus efeitos.
+!! Direitos políticos: **cassação nunca**; **perda** = naturalização cancelada; **suspensão** = incapacidade absoluta, condenação criminal, prisão provisória, improbidade. A condenação criminal suspende **qualquer que seja a pena** e só enquanto durarem seus efeitos.
 
 ?? Uma pessoa condenada definitivamente a pena restritiva de direitos tem os direitos políticos suspensos? | Sim. A suspensão se aplica a qualquer pena (STF, Tema 370; art. 15, III, da Constituição).
+?? O preso provisório pode votar? | Não. Desde a EC 142/2026, os direitos políticos ficam suspensos durante o recolhimento, mesmo sem condenação (art. 15, III-A, da Constituição).
 ?? Terminada a pena, a pessoa precisa de reabilitação para recuperar os direitos políticos? | Não (Súmula 9 do TSE).
 
 # Justiça Eleitoral
@@ -1505,13 +1528,13 @@ Os artigos deste tema são da **Lei 9.504/1997**.
 !! Propaganda **proibida**: "**O-S-B**": **O**utdoor, **S**howmício, **B**rindes. Internet: **sem pagamento**, salvo **impulsionamento**. Pesquisa: registro **5 dias** antes.
 
 ## Financiamento das campanhas
-- **Pessoas jurídicas não podem doar:** o STF declarou **inconstitucionais** as doações de empresas a campanhas e partidos (ADI 4.650, 2015).
+- **Pessoas jurídicas:** em 2015, o STF declarou **inconstitucionais** as doações de empresas a campanhas e partidos (ADI 4.650). A **EC 143/2026** voltou a permitir que empresas financiem campanhas, mas **nos termos da lei** (art. 17, §10, da Constituição). Os limites e as regras dependem de uma lei que ainda não foi feita.
 - **Pessoas físicas:** **as doações e contribuições de pessoas físicas ficam limitadas a 10% dos rendimentos brutos auferidos pelo doador no ano anterior à eleição** (art. 23, §1º). A doação acima do limite sujeita o infrator a **multa de até 100% da quantia em excesso** (§3º).
 - **Autofinanciamento:** o candidato pode usar recursos próprios em sua campanha até **10% dos limites de gastos** estabelecidos para o cargo ao qual concorre (art. 23, §2º-A).
 - **Fundos públicos:** as campanhas são financiadas principalmente pelo **Fundo Especial de Financiamento de Campanha** (FEFC, art. 16-C) e pelo **fundo partidário**.
 - **Mulheres e pessoas negras:** os partidos devem destinar no mínimo **30%** do FEFC e do fundo partidário às **candidaturas femininas**, proporcionalmente ao número de candidatas (art. 17, §8º, da Constituição, incluído pela EC 117/2022), e **30%** às **candidaturas de pessoas pretas e pardas** (EC 133/2024).
 
-!! Financiamento: empresa **não** doa (ADI 4.650); pessoa física até **10% dos rendimentos** do ano anterior; candidato até **10% do limite** de gastos; **30%** dos fundos para **mulheres** e **30%** para **pessoas negras**.
+!! Financiamento: empresa depende de **lei nova** (EC 143/2026; antes, proibido pela ADI 4.650); pessoa física até **10% dos rendimentos** do ano anterior; candidato até **10% do limite** de gastos; **30%** dos fundos para **mulheres** e **30%** para **pessoas negras**.
 
 > Exemplo: em julho, uma pré-candidata publica nas redes um vídeo falando de seus projetos para a saúde, sem pedir votos: é **pré-campanha lícita** (art. 36-A). Se terminasse o vídeo com "no dia da eleição, conto com seu voto", haveria **pedido explícito de voto** e propaganda **antecipada**, sujeita a multa. Depois de 15 de agosto, ela pode fazer propaganda, mas sem outdoor, showmício ou brindes.
 
@@ -1520,7 +1543,7 @@ Os artigos deste tema são da **Lei 9.504/1997**.
 ?? O candidato pode distribuir bonés com seu número? | Não. É vedada a distribuição de brindes (art. 39, §6º, da Lei 9.504/1997).
 ?? O candidato pode pagar por anúncios na internet? | Só pelo impulsionamento de conteúdos, identificado como tal (art. 57-C da Lei 9.504/1997).
 ?? Qual é o limite de doação de uma pessoa física? | 10% dos rendimentos brutos do ano anterior à eleição (art. 23, §1º, da Lei 9.504/1997).
-?? Uma empresa pode doar para campanhas? | Não (STF, ADI 4.650).
+?? Uma empresa pode doar para campanhas? | A EC 143/2026 voltou a permitir, nos termos da lei (art. 17, §10, da Constituição), mas falta a lei que fixe os limites e as regras. De 2015 a 2026, a doação era proibida (STF, ADI 4.650).
 
 # Ilícitos eleitorais
 ## Captação ilícita de sufrágio
@@ -1613,11 +1636,11 @@ Os artigos deste tema são do **Código Eleitoral**, salvo indicação.
 * Direitos políticos: soberania popular; plebiscito antes, referendo depois; iniciativa popular 1%; voto obrigatório 18 e facultativo A-70-16; inalistáveis (estrangeiro e conscrito)
 * Elegibilidade: N-P-A-D-F-I; 35-30-21-18 (posse; 18 no registro); domicílio e filiação 6 meses; sem candidatura avulsa
 * Inelegibilidades: analfabeto; reeleição única (prefeito itinerante); desincompatibilização 6 meses; reflexa até 2º grau (SV 18); militar 10 anos; Ficha Limpa (colegiado; 8 anos; não é pena; LC 219/2025 e ADI 7.881); servidores 3 meses
-* Perda e suspensão: cassação vedada; art. 15; qualquer pena (Tema 370); Súmula 9 do TSE
+* Perda e suspensão: cassação vedada; art. 15; qualquer pena (Tema 370); preso provisório (EC 142/2026); Súmula 9 do TSE
 * Justiça Eleitoral: TSE 3-2-2; TRE 2-2-1-2; biênios; TSE irrecorrível (salvo CF e HC/MS denegados); crimes conexos (Inq 4.435); consultas em tese
 * Partidos: caráter nacional; direito privado com estatuto no TSE; cláusula de desempenho (2,5% em 2026); coligação só majoritária; federação 4 anos; fidelidade só proporcional (ADI 5.081); janela de 30 dias
 * Sistemas: majoritário absoluto (200 mil eleitores) e simples; votos válidos; segundo turno; Senado 8 anos; posse 5 e 6 de janeiro; QE, QP, 10% e sobras (ADI 7.228)
-* Campanha: calendário (20/7 a 5/8; 15/8; 16/8); 100% + 1 candidatos; cota 30% (Súmula 73); propaganda (36-A; O-S-B; impulsionamento; IA; direito de resposta 24-48-72); pesquisas 5 dias; financiamento (ADI 4.650; 10%; 30% mulheres e negros)
+* Campanha: calendário (20/7 a 5/8; 15/8; 16/8); 100% + 1 candidatos; cota 30% (Súmula 73); propaganda (36-A; O-S-B; impulsionamento; IA; direito de resposta 24-48-72); pesquisas 5 dias; financiamento (empresas: EC 143/2026, depende de lei; 10%; 30% mulheres e negros)
 * Ilícitos: 41-A (sem pedido explícito); condutas vedadas (3 meses; inaugurações); abuso na AIJE (gravidade; 8 anos)
 * Ações e recursos: AIRC 5 (eleitor não); AIJE e 41-A até a diplomação; 30-A 15 dias; AIME 15 (segredo); RCED 3; novas eleições (art. 224); recurso 3 dias; efeito suspensivo na cassação
 * Crimes: ação pública; 299 compra e venda; 350 caixa dois; 326-B violência política contra a mulher; boca de urna; prisão 5 dias antes e 48h depois`

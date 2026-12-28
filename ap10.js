@@ -110,7 +110,7 @@ O Exame é aplicado pela **FGV** em parceria com o Conselho Federal da OAB. Pode
 
 ## Direito Constitucional (6)
 - **Princípios fundamentais:** fundamentos do art. 1º (**SO-CI-DI-VA-PLU**); objetivos do art. 3º com verbos (erradicar a pobreza, **reduzir** as desigualdades); princípios internacionais do art. 4º (asilo político, não-intervenção).
-- **Ordem econômica e social:** art. 170; política urbana (plano diretor acima de 20 mil habitantes; usucapião de 250 m²); reforma agrária (art. 185); guardas municipais; transporte gratuito aos maiores de 65 anos.
+- **Ordem econômica e social:** art. 170; política urbana (plano diretor acima de 20 mil habitantes; usucapião de 250 m²); reforma agrária (art. 185); segurança pública (polícias do art. 144, com as polícias municipais da EC 142/2026); transporte gratuito aos maiores de 65 anos.
 - **Controle de constitucionalidade:** legitimados do art. 103; ADI, ADC e ADPF; cláusula de reserva de plenário (art. 97; Súmula Vinculante 10).
 - **Processo legislativo:** emenda constitucional proposta por 1/3 da Câmara ou do Senado, pelo Presidente ou por mais da metade das Assembleias Legislativas; aprovação por 3/5, em dois turnos, em cada Casa; cláusulas pétreas (art. 60, §4º).
 - **Remédios constitucionais** e **direitos fundamentais** (art. 5º).

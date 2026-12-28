@@ -74,7 +74,7 @@ o:["exigem dolo, não havendo mais a modalidade culposa","podem ser culposos nos
 e:"Segundo o STF (Tema 1.199), a revogação da modalidade culposa não alcança condenações transitadas em julgado.",f:"Art. 1º, §§1º a 3º, da Lei 8.429/1992; STF, ARE 843.989 (Tema 1.199)"},
 {id:"ad12",m:"adm",a:"Improbidade",q:"Após a Lei 14.230/2021, a ação de improbidade administrativa prescreve em:",
 o:["oito anos, contados a partir da ocorrência do fato ou, nas infrações permanentes, do dia em que cessou a permanência","cinco anos após o término do mandato, do cargo em comissão ou da função de confiança","dez anos, contados da data em que o fato se tornou conhecido pela autoridade competente ou, nas infrações permanentes, do término do mandato do agente","é imprescritível, tanto quanto às sanções quanto ao ressarcimento do dano ao erário"],
-e:"O ressarcimento de dano ao erário decorrente de ato doloso de improbidade continua imprescritível (STF, Tema 897).",f:"Art. 23 da Lei 8.429/1992"},
+e:"Depois de uma interrupção, como o ajuizamento da ação, o prazo recomeça por inteiro, com teto de 20 anos (STF, ADIs 7.156 e 7.236). Já o ressarcimento do dano causado por ato doloso de improbidade é imprescritível (Tema 897).",f:"Art. 23 da Lei 8.429/1992; STF, Tema 897 e ADIs 7.156 e 7.236"},
 {id:"ad13",m:"adm",a:"Serviços públicos",q:"A retomada do serviço pelo poder concedente durante o prazo da concessão, por motivo de interesse público, mediante lei autorizativa específica e após prévio pagamento da indenização, denomina-se:",
 o:["encampação","caducidade","rescisão","anulação"],
 e:"A caducidade, ao contrário, decorre de inadimplemento da concessionária (art. 38).",f:"Art. 37 da Lei 8.987/1995"},

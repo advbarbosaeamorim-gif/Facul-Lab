@@ -559,6 +559,7 @@ A **interrupção** da prescrição faz o prazo **recomeçar do zero**. Ela **so
 !! Suspensão = o prazo **para e depois continua** de onde parou. Interrupção = o prazo **zera e recomeça**, e **só uma vez**.
 
 ## Prazos mais cobrados
+- **20 anos:** reparação civil de **crianças e adolescentes vítimas de crimes contra a dignidade sexual**, contados da data em que a vítima completar **18 anos** (art. 206, §6º, incluído pela **Lei 15.579/2026**).
 - **10 anos:** prazo **geral**, quando a lei não fixar outro menor (art. 205).
 - **5 anos:** cobrança de **dívidas líquidas constantes de instrumento público ou particular** (art. 206, §5º, I); pretensão dos profissionais liberais pelos seus honorários (§5º, II).
 - **4 anos:** pretensão relativa à tutela, a contar da aprovação das contas (art. 206, §4º).
@@ -570,7 +571,7 @@ A **interrupção** da prescrição faz o prazo **recomeçar do zero**. Ela **so
 
 > Atenção: segundo o STJ, o prazo de **3 anos** para a "reparação civil" (art. 206, §3º, V) aplica-se à responsabilidade **extracontratual** (o acidente de trânsito, por exemplo). Para a responsabilidade **contratual** (o inadimplemento de um contrato), aplica-se o prazo geral de **10 anos** (art. 205).
 
-!! Prazos-chave: "**10** é a regra (e o contrato descumprido), **5** é dívida no papel, **3** é dano extracontratual e aluguel, **2** é pensão, **1** é seguro."
+!! Prazos-chave: "**20** é a vítima de crime sexual na infância (conta dos 18 anos), **10** é a regra (e o contrato descumprido), **5** é dívida no papel, **3** é dano extracontratual e aluguel, **2** é pensão, **1** é seguro."
 
 > Exemplo: Carlos bateu no carro de Daniela em 2020 (responsabilidade extracontratual). Daniela tinha até 2023 para cobrar a indenização (3 anos). Já Eduardo não pagou o preço de um contrato de prestação de serviços vencido em 2020: o credor tem 5 anos se a dívida for líquida e constar de instrumento escrito, ou 10 anos pelo inadimplemento contratual, conforme o caso.
 
@@ -967,6 +968,8 @@ Por causa do status supralegal do **Pacto de San José da Costa Rica**, que pro�
 - **Prisão:** ninguém será preso senão em **flagrante delito** ou por **ordem escrita e fundamentada** de autoridade judiciária competente, salvo nos casos de transgressão militar ou crime propriamente militar (inciso LXI).
 - O preso será informado de seus direitos, entre os quais o de **permanecer calado** (inciso LXIII).
 - **Prisão civil:** não haverá prisão civil por dívida, **salvo a do responsável pelo inadimplemento voluntário e inescusável de obrigação alimentícia** (e a do depositário infiel, hoje inaplicável) (inciso LXVII).
+- **Vítimas de crime** (inciso LXXX, incluído pela **EC 142/2026**): têm direito a proteção, informação, assistência, acesso à justiça e **participação no processo penal**, na forma da lei.
+- **Crime organizado** (inciso XLVI-A, também da EC 142/2026): a lei deve prever sanções mais duras e um regime especial para integrantes e líderes de **facções e milícias**.
 
 !! Imprescritíveis = "**RA-GA**": **RA**cismo e **G**rupos **A**rmados. Os "**3TH**" (Tortura, Tráfico, Terrorismo e Hediondos) são inafiançáveis e sem graça ou anistia, mas prescrevem.
 
@@ -1039,7 +1042,7 @@ Nacionalidade é o **vínculo jurídico-político** que liga uma pessoa a um Est
 ## Brasileiros natos (art. 12, I)
 - **a)** os **nascidos no Brasil**, ainda que de pais estrangeiros, **desde que estes não estejam a serviço de seu país** (critério do solo, _jus soli_);
 - **b)** os **nascidos no estrangeiro** de pai brasileiro ou mãe brasileira, **desde que qualquer deles esteja a serviço do Brasil** (critério do sangue, _jus sanguinis_, combinado com o serviço);
-- **c)** os nascidos no estrangeiro de pai brasileiro ou de mãe brasileira, **desde que sejam registrados em repartição brasileira competente** (um consulado) **ou** venham a **residir no Brasil** e **optem**, em qualquer tempo, **depois de atingida a maioridade**, pela nacionalidade brasileira (redação da EC 54/2007).
+- **c)** os nascidos no estrangeiro de pai brasileiro ou de mãe brasileira, **desde que sejam registrados em repartição brasileira competente** (um consulado) **ou** venham a **residir no Brasil** e **optem**, em qualquer tempo, **depois de atingida a maioridade**, pela nacionalidade brasileira (redação da EC 54/2007). A mesma regra vale para o filho **adotado** no exterior por brasileiro e registrado no consulado, porque a Constituição proíbe diferença entre filhos biológicos e adotivos (STF, **Tema 1.253**, 2026).
 
 > Exemplo: o filho de um casal de turistas japoneses, nascido em São Paulo, é brasileiro nato (alínea a). O filho de uma diplomata brasileira em missão em Paris, nascido lá, é brasileiro nato (alínea b). O filho de um engenheiro brasileiro que trabalha para uma empresa privada em Londres, nascido lá, será brasileiro nato se for registrado no consulado brasileiro, ou se vier morar no Brasil e optar pela nacionalidade depois dos 18 anos (alínea c).
 
@@ -1068,6 +1071,7 @@ Será declarada a **perda** da nacionalidade do brasileiro que (art. 12, §4º):
 Antes da EC 131/2023, o brasileiro que adquirisse outra nacionalidade, em regra, perdia a brasileira. Hoje, a **aquisição de outra nacionalidade, por si só, não gera a perda**. A renúncia, por sua vez, **não impede** que o interessado **readquira** sua nacionalidade brasileira originária, nos termos da lei (art. 12, §5º).
 
 ?? O filho de pais estrangeiros a serviço de seu país, nascido no Brasil, é brasileiro nato? | Não. A alínea a do art. 12, I, exclui os filhos de estrangeiros que estejam a serviço de seu país.
+?? A criança nascida no exterior, adotada por brasileiro e registrada no consulado, é brasileira nata? | Sim. A alínea c do art. 12, I, vale também para o filho adotivo (STF, Tema 1.253).
 ?? Quanto tempo de residência se exige do originário de país de língua portuguesa para a naturalização? | Um ano ininterrupto, além de idoneidade moral (art. 12, II, a).
 ?? Um brasileiro naturalizado pode ser Senador? E Presidente do Senado? | Pode ser Senador, mas não Presidente do Senado, que é cargo privativo de brasileiro nato (art. 12, §3º).
 ?? O brasileiro que adquire outra nacionalidade perde a brasileira? | Não, desde a EC 131/2023. A perda só ocorre por cancelamento judicial da naturalização ou por pedido expresso, ressalvada a apatridia.
@@ -1108,8 +1112,11 @@ Para ser candidato, é preciso:
 - **cancelamento da naturalização** por sentença transitada em julgado (perda);
 - **incapacidade civil absoluta** (suspensão);
 - **condenação criminal transitada em julgado**, enquanto durarem seus efeitos (suspensão);
+- **prisão provisória**, durante o período de recolhimento (suspensão; inciso III-A, incluído pela **EC 142/2026**);
 - **recusa de cumprir obrigação a todos imposta** ou prestação alternativa (escusa de consciência, art. 5º, VIII);
 - **improbidade administrativa**, nos termos do art. 37, §4º (suspensão).
+
+> Atenção: até dezembro de 2026, quem estava preso sem condenação definitiva podia votar. Com a **EC 142/2026**, os direitos políticos ficam **suspensos enquanto a pessoa estiver recolhida**, mesmo sem condenação, e voltam quando ela é solta.
 
 ## Anterioridade eleitoral
 A lei que **alterar o processo eleitoral** entrará em vigor na data de sua publicação, mas **não se aplicará à eleição que ocorra até 1 ano da data de sua vigência** (art. 16). A regra impede que as regras do jogo sejam mudadas às vésperas da eleição. Por isso, a Lei da Ficha Limpa, de junho de 2010, não pôde ser aplicada às eleições de outubro de 2010 (RE 633.703).
@@ -1123,6 +1130,7 @@ A lei que **alterar o processo eleitoral** entrará em vigor na data de sua publ
 ?? O divórcio durante o mandato do Prefeito afasta a inelegibilidade reflexa da ex-esposa? | Não (Súmula Vinculante 18).
 ?? Uma lei que altera o processo eleitoral, publicada em março, aplica-se à eleição de outubro do mesmo ano? | Não. Só se aplica às eleições que ocorram depois de 1 ano da sua vigência (art. 16).
 ?? A condenação criminal transitada em julgado gera perda ou suspensão dos direitos políticos? | Suspensão, enquanto durarem os efeitos da condenação (art. 15, III).
+?? Quem está em prisão preventiva pode votar? | Não. Desde a EC 142/2026, a prisão provisória suspende os direitos políticos durante o recolhimento (art. 15, III-A).
 
 ::mapa Direito Constitucional I
 * Constituição: Lassalle (fatores reais); Schmitt (decisão); Kelsen (norma); Hesse (força normativa); CF/88 escrita, promulgada, rígida, analítica; preâmbulo sem força normativa
@@ -1136,7 +1144,7 @@ A lei que **alterar o processo eleitoral** entrará em vigor na data de sua publ
 * Art. 5º: igualdade material; casa FDSJ; sigilo e CPI; reunião com aviso; associação (suspender x dissolver); júri; RA-GA x 3TH
 * Remédios: HC (sem advogado); MS (120 dias; líquido e certo; coletivo); MI (concretista); HD (recusa prévia); ação popular (cidadão)
 * Sociais e nacionalidade: art. 6º; reserva do possível x mínimo existencial; natos (alíneas a, b, c); naturalizados (1 e 15 anos); MP3.COM; EC 131/2023
-* Políticos: voto obrigatório e facultativo; 35-30-21-18; reeleição; inelegibilidade reflexa (SV 18); art. 15; anterioridade eleitoral (art. 16)`,
+* Políticos: voto obrigatório e facultativo; 35-30-21-18; reeleição; inelegibilidade reflexa (SV 18); art. 15 (preso provisório: EC 142/2026); anterioridade eleitoral (art. 16)`,
 
 pen1:`# Para que serve o Direito Penal
 O Direito Penal é o ramo do Direito que define quais comportamentos são **crimes** e quais **penas** se aplicam a quem os pratica. Ele existe para proteger os **bens jurídicos** mais importantes da vida em sociedade: a vida, a integridade física, a liberdade, o patrimônio, a dignidade sexual, a fé pública, a administração pública, o meio ambiente. Bem jurídico é tudo aquilo que a sociedade considera tão valioso que merece a proteção mais forte que o Estado pode dar.
@@ -1955,10 +1963,12 @@ Considera-se **litigante de má-fé** aquele que, por exemplo, deduzir pretensã
 
 ## Gratuidade da justiça
 A pessoa natural ou jurídica, brasileira ou estrangeira, com **insuficiência de recursos** para pagar as custas, as despesas processuais e os honorários advocatícios tem direito à **gratuidade da justiça** (art. 98).
-- Presume-se verdadeira a alegação de insuficiência deduzida **exclusivamente por pessoa natural** (art. 99, §3º). A pessoa jurídica precisa **provar** a insuficiência.
+- Pelo CPC, presume-se verdadeira a alegação de insuficiência deduzida **exclusivamente por pessoa natural** (art. 99, §3º). A pessoa jurídica precisa **provar** a insuficiência (Súmula 481 do STJ).
 - O juiz **somente poderá indeferir** o pedido se houver nos autos elementos que evidenciem a falta dos pressupostos, devendo, antes, determinar à parte a comprovação (art. 99, §2º).
 - A **assistência do requerente por advogado particular não impede** a concessão da gratuidade (art. 99, §4º).
 - Contra a decisão que **indeferir** a gratuidade ou **acolher** pedido de sua revogação, cabe **agravo de instrumento** (art. 101).
+
+> Atenção: em setembro de 2026, o STF mudou essa presunção (**ADC 80**). Nas ações ajuizadas a partir de **16/9/2026**, em qualquer ramo da Justiça, a falta de recursos só é presumida para quem recebe **até R$ 5 mil por mês** ou é atendido pela **Defensoria Pública**. Quem ganha mais precisa **comprovar** que não pode pagar. A presunção é relativa: o juiz pode negar o benefício se o patrimônio ou a renda da família mostrar o contrário. A regra não alcança o 1º grau dos **Juizados Especiais**, onde não se pagam custas.
 
 ## O juiz
 ### Poderes e deveres
@@ -1990,6 +2000,7 @@ O impedimento e a suspeição são alegados em **petição específica**, dirigi
 ?? Qual é o limite da multa por litigância de má-fé? | Superior a 1% e inferior a 10% do valor corrigido da causa (art. 81); até 10 salários mínimos se o valor da causa for irrisório ou inestimável.
 ?? Qual é a diferença de consequência entre impedimento e suspeição do juiz? | A sentença proferida por juiz impedido pode ser rescindida (art. 966, II); a proferida por juiz suspeito não.
 ?? O núcleo de prática jurídica da faculdade tem prazo em dobro? | Sim (art. 186, §3º).
+?? Quem tem a falta de recursos presumida ao pedir a gratuidade? | Quem recebe até R$ 5 mil por mês ou é atendido pela Defensoria Pública. Acima disso, é preciso comprovar (STF, ADC 80, ações ajuizadas a partir de 16/9/2026).
 
 # Litisconsórcio e intervenção de terceiros
 ## Litisconsórcio
@@ -2163,7 +2174,7 @@ Haverá resolução de mérito quando o juiz:
 * Processo: relação triangular; pressupostos de existência e validade; capacidades; perempção (3 abandonos); arbitragem não de ofício
 * Normas fundamentais: arts. 1º a 12; primazia do mérito; boa-fé; cooperação; vedação de surpresa (art. 10)
 * Competência: MPF absoluta x TV relativa; domicílio do réu; imóveis; foros especiais (art. 53); conexão; continência; perpetuação; foro de eleição (Lei 14.879/2024)
-* Sujeitos: curador especial; consentimento do cônjuge; má-fé (1% a 10%); honorários; gratuidade; impedimento x suspeição; prazo em dobro
+* Sujeitos: curador especial; consentimento do cônjuge; má-fé (1% a 10%); honorários; gratuidade (presunção até R$ 5 mil, ADC 80); impedimento x suspeição; prazo em dobro
 * Terceiros: litisconsórcio (necessário x unitário); assistência; denunciação; chamamento; IDPJ; amicus curiae
 * Atos: instrumentalidade; negócio processual; sentença x interlocutória x despacho; dias úteis; recesso; 5 dias; juiz 5-10-30; citação eletrônica; nulidade sem prejuízo
 * Fim: suspensão; art. 485 (sem mérito); art. 487 (com mérito); desistência x renúncia`

@@ -21,7 +21,8 @@ window.NIVEIS[2]+=" bn02 bn04 bn05 nj01 nj03 bf01 pd03 pd06 pd07";
 window.NIVEIS[3]+=" nj02 bf02 pd04";
 
 /* Revisão do banco (dez/2026): questões trocadas e novas. */
-window.NIVEIS[0]+=" wr01 xi07";
-window.NIVEIS[1]+=" wi03 we05 we10 zk01 zk11 wd03 wc08 wn07 wn02 wn05 r234 wm06 pv50 pv20 pv33 zb09 yt28 wq03 wq01";
-window.NIVEIS[2]+=" wa07 wl01 wl03 wo02 we08 wi08 wl04 wl06 wi05 wo06 wf04 wf05 wb05 zk05 wf01 wf07 yk06 wk06 wd07 wk02 wk01 wk03 wk04 wh03 wh08 wg01 wg05 wg07 p214 rv19 r137 wn06 wn04 yp04 zb07 yb20 tr44 xt14 wq04 wq05 di12 xh13 xh14 wp03 wp05 em49 ws03 te26 cr13";
-window.NIVEIS[3]+=" wo01 wa01 wi01 wo04 wl07 wi06 wf02 yk10 wh01 wk09 wh05 p333 wj08 wj04 wj07 p232 wn01 zr06 yd25 xo14 am27 wq06 xo01 fi44 wr03 wr04 el23 xi15 xi11 xh05 xf16 xf19 wp04 ws04 ps19 xv08";
+window.NIVEIS[0]+=" wr01 xi07 so51 so60 so63 ps51 ps67 ws23";
+window.NIVEIS[1]+=" wi03 we05 we10 zk01 zk11 wd03 wc08 wn07 wn02 wn05 r234 wm06 pv50 pv20 pv33 zb09 yt28 wq03 wq01 ie51 ie52 ie54 ie55 ie58 ie59 ie61 ie62 ie63 ie64 ie69 te51 te52 te53 te55 te58 te60 te62 te63 te66 te68 te69 te72 so52 so56 so57 so61 so64 so66 so67 so68 so71 ps55 ps57 ps66 ps68 ps71 ps72 cr51 cr52 cr54 cr56 cr61 cr62 cr65 cr67 cr68 cr70 cr71 ws07 ws08 ws11 ws15 ws16 ws21 ws22 ws27 zk15 zk18 zc04";
+window.NIVEIS[2]+=" wa07 wl01 wl03 wo02 we08 wi08 wl04 wl06 wi05 wo06 wf04 wf05 wb05 zk05 wf01 wf07 yk06 wk06 wd07 wk02 wk01 wk03 wk04 wh03 wh08 wg01 wg05 wg07 p214 rv19 r137 wn06 wn04 yp04 zb07 yb20 tr44 xt14 wq04 wq05 di12 xh13 xh14 wp03 wp05 em49 ws03 te26 cr13 ie53 ie56 ie57 ie65 ie66 ie67 ie68 ie70 ie72 te54 te56 te57 te59 te61 te64 te65 te67 te70 te71 so53 so54 so59 so62 so65 so70 so72 ps52 ps54 ps56 ps58 ps60 ps61 ps63 ps64 ps65 ps69 cr53 cr55 cr57 cr58 cr59 cr60 cr63 cr64 cr66 cr72 ws09 ws10 ws12 ws13 ws14 ws17 ws18 ws20 ws24 ws25 ws26 zk14 zk16 zk17 zp17 zv03 zn01 zo02 zo03 zb12";
+window.NIVEIS[3]+=" wo01 wa01 wi01 wo04 wl07 wi06 wf02 yk10 wh01 wk09 wh05 p333 wj08 wj04 wj07 p232 wn01 zr06 yd25 xo14 am27 wq06 xo01 fi44 wr03 wr04 el23 xi15 xi11 xh05 xf16 xf19 wp04 ws04 ps19 xv08 ie60 ie71 te73 so55 so58 ps53 ps59 ps62 ps70 cr69 ws19 zp18 zs04 zu02 zv04 zn02 zl02 yd32 yd33";
+window.NIVEIS[4]+=" so69 yd31";
