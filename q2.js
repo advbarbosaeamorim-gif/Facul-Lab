@@ -133,9 +133,9 @@ e:"Também são exclusivas a confirmação de testamento e o inventário de bens
 {id:"di11",m:"inter",a:"Tratados",q:"No processo de incorporação de tratados ao direito brasileiro:",
 o:["o Presidente celebra o tratado, o Congresso o aprova por decreto legislativo e o Presidente o promulga por decreto","o Congresso celebra o tratado, e o Presidente o ratifica e o promulga por decreto","o tratado vale internamente a partir da assinatura pelo Presidente, independentemente de aprovação","a aprovação cabe ao STF, que examina a constitucionalidade do tratado antes da ratificação pelo Presidente da República"],
 e:"Compete ao Congresso resolver definitivamente sobre tratados que acarretem encargos ao patrimônio nacional.",f:"Arts. 49, I, e 84, VIII, da CF"},
-{id:"di12",m:"inter",a:"Princípios",q:"A concessão de asilo político é, segundo a Constituição:",
-o:["um dos princípios que regem a República nas relações internacionais","matéria de competência exclusiva do STF","vedada a estrangeiros acusados de crime comum de menor gravidade","dependente de aprovação do Senado"],
-e:"Também não se extradita estrangeiro por crime político ou de opinião (art. 5º, LII).",f:"Art. 4º, X, da CF"},
+{id:"di12",m:"inter",a:"Asilo",q:"Um perseguido político pede proteção dentro da embaixada brasileira em seu próprio país, e o Brasil concede. Esse asilo é:",
+o:["diplomático","territorial","uma forma de refúgio","inválido, pois só se pede asilo em solo brasileiro"],
+e:"O asilo diplomático é provisório: abriga a pessoa até que ela possa sair do país em segurança. Já em território brasileiro, o asilo é o territorial. Conceder asilo é um dos princípios do Brasil nas relações internacionais.",f:"Art. 4º, X, da Constituição; art. 27 da Lei 13.445/2017"},
 
 /* ===== FINANCEIRO ===== */
 {id:"fi06",m:"fin",a:"Leis orçamentárias",q:"As leis do plano plurianual, de diretrizes orçamentárias e do orçamento anual são de iniciativa:",

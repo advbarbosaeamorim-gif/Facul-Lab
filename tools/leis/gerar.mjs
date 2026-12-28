@@ -44,7 +44,7 @@ async function baixar(url, arq, binario) {
   if (!BAIXAR && existsSync(arq)) return readFileSync(arq, binario ? undefined : "utf8");
   for (let t = 0; t < 4; t++) {
     try {
-      const r = await fetch(url, { headers: { "user-agent": "facul-lab (gerador de leis)" } });
+      const r = await fetch(url, { headers: { "user-agent": "gerador-de-leis/1.0" } });
       if (!r.ok) throw new Error("HTTP " + r.status);
       const b = Buffer.from(await r.arrayBuffer());
       writeFileSync(arq, b);

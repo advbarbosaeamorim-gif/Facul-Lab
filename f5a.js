@@ -82,5 +82,5 @@ addQ("pp","pp1","r1",1,[
 ]);
 
 addQ("pp","pp1","r1",37,[
-["Provas","São inadmissíveis as provas derivadas das ilícitas, salvo quando:",["não evidenciado o nexo de causalidade entre umas e outras, ou quando as derivadas puderem ser obtidas por uma fonte independente das primeiras","forem necessárias à acusação para comprovar a autoria de crime grave","o crime for hediondo ou equiparado, caso em que todas as provas derivadas podem ser usadas pela acusação, mesmo que haja nexo de causalidade com a ilícita","o juiz entender conveniente, ponderando o interesse público e o direito do réu"],"É a teoria dos frutos da árvore envenenada, com suas exceções legais.","Art. 157, §1º, do CPP"]
+["Provas","Declarada ilícita uma prova e preclusa a decisão que mandou retirá-la do processo, ela será:",["inutilizada, e as partes podem acompanhar o ato","guardada em cofre até a prescrição do crime","devolvida à polícia, para servir a outra investigação","mantida em apenso, para consulta do tribunal"],"A lei quer apagar a influência da prova ilícita: ela sai dos autos e é destruída. As provas derivadas também caem, salvo sem nexo com a ilícita ou vindas de fonte independente.","Art. 157, §§1º a 3º, do CPP"]
 ]);
